@@ -101,7 +101,12 @@ def process_tab(t, d):
     pairings = load(d, "pairings") or {}
     dates = sorted(r["starts_at"][:10] for r in prelims if r.get("starts_at"))
     date = dates[0] if dates else (t.date if isinstance(t.date, str) else None)
-    info = {"date": date, "date_source": "tab" if dates else ("sheet" if date else "none"), "n_prelims": n_prelim}
+    source = "tab" if dates else ("sheet" if date else "none")
+    if not date:  # older tabs: use when the final ballots were entered (the last day)
+        stamps = sorted(b["timestamp"][:10] for v in (load(d, "ballots") or {}).values() for b in (v or []) if b.get("timestamp"))
+        if stamps:
+            date, source = stamps[0], "final ballots"
+    info = {"date": date, "date_source": source, "n_prelims": n_prelim}
 
     short_to_url = {tm.get("short_name"): u for u, tm in teams.items()}
     id_to_url = {u.rstrip("/").split("/")[-1]: u for u in teams}
