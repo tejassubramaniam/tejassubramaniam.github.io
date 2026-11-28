@@ -1,6 +1,6 @@
 ---
 name: debate-speaker-stats
-description: Look up a BP debater by name in a bundled dataset of ~225 competitive university debating tabs (2022 onwards, class S-A or above on the Auto-CV tournament list, excluding Asian and African circuits except ABP) and report their speaker average over their last 5 comps, last 10 comps and whole career, plus their Auto-CV speaking, judging and combined scores with the achievements behind them. Use whenever the user gives a debater's name and asks about their speaks, speaker average, CV, Auto CV score, results, breaks or tournament history, or asks to compare debaters.
+description: Look up a debater by name in a bundled dataset of ~300 competitive university debating tabs worldwide (2020 onwards, class S-A or above on the Auto-CV tournament list) and report their speaker average over their last 5 comps, last 10 comps and whole career, plus their Auto-CV speaking, judging and combined scores with the achievements behind them. Use whenever the user gives a debater's name and asks about their speaks, speaker average, CV, Auto CV score, results, breaks or tournament history, or asks to compare debaters.
 ---
 
 # Debate speaker stats
@@ -21,8 +21,8 @@ python3 scripts/lookup.py "Tejas Subramaniam"
   (nicknames), and for names of three or more words it also tries first+last and first two words.
   It does not know that Matt = Matthew.
 - **Not sure of the spelling:** `lookup.py --search toomey` lists matching names and how many tabs each appears on.
-- **Include Australs/AP-format speaks in the averages:** add `--all-formats`. By default averages use BP
-  tabs only, because 3v3 speaks sit on a lower scale (roughly 77 there ≈ 79 in BP).
+- **Include Australs/AP/World Schools-format speaks in the averages:** add `--all-formats`. By default averages use BP
+  tabs only, because 3v3 speaks sit on different scales (Auto-CV equates 79.11 in BP to 77.17 Australs, 79.28 AP).
 - **Structured output:** add `--json`.
 
 Always check the "Matched tab names" line. If it pulls in someone else with a similar name, or misses
@@ -49,9 +49,11 @@ separated.
 
 ## Caveats to tell the user when relevant
 
-- The dataset is a **subset** of the Auto-CV list: only 2022+ tabs of class S-A or higher, outside the Asian and African
-  circuits (ABP kept), and no WSDC. So Auto-CV scores here are usually **at or below** the official app's. They're
-  lower for anyone whose best results are older, from smaller tournaments, or from the excluded circuits.
+- The dataset is a **subset** of the Auto-CV list: university tabs from 2020 onwards of class S-A or higher, all regions,
+  but no WSDC (schools) or NorthAms (2v2). So Auto-CV scores here are usually **at or below** the official app's.
+  They're lower for anyone whose best results are pre-2020, from smaller tournaments (below S-A), or at WSDC.
+- AP, Australs and World Schools format tabs are included for CV scores but left out of speaker averages by default,
+  because their speaks sit on different scales.
 - A few tabs could not be read or hide their scores; `data/tournaments.csv` has a `scraped` flag and `n_speeches` per tab.
 - Concurrent (gold/silver) outrounds and ESL/EFL subtournament rules beyond the category class are simplified.
 - Dates come from each tab's first prelim; tabs with no date use a mid-year placeholder (`date_source` column).
