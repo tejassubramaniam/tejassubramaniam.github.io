@@ -49,6 +49,10 @@ CONCURRENT = {"gold": 1, "silver": 2, "bronze": 3, "plastic": 3}
 THREE_V_THREE = {"Australs", "AP", "World Schools"}
 
 
+OVERRIDES = {(r.tournament, r.team, r.tab_name): r.real_name
+             for r in pd.read_csv(Path(__file__).with_name("name_overrides.csv")).itertuples()}
+PLACEHOLDER = r"(?i).*\b(speaker|redacted|swing)\b"
+
 APPROX_DATES = {  # usual time of year, for tabs that carry no dates
     "Cambridge IV 2022": "2022-11-19", "Cambridge IV 2023": "2023-11-04", "Doxbridge Pre-WUDC 2022": "2022-12-10",
     "Imperial IV 2023": "2023-02-25", "LSE IV 2023": "2023-11-11", "Ljubljana IV 2022": "2022-11-12",
@@ -98,6 +102,11 @@ def process_tab(t, d):
         for s in tm.get("speakers", []):
             speakers.setdefault(s["url"], {**s, "team": tm["url"]})
             speakers[s["url"]].setdefault("team", tm["url"])
+    for sp in speakers.values():  # known identities of redacted speakers (build/name_overrides.csv)
+        tm = teams.get(sp.get("team"), {})
+        real = OVERRIDES.get((t.tournament, tm.get("short_name"), sp.get("name")))
+        if real:
+            sp["name"] = real
     pairings = load(d, "pairings") or {}
     dates = sorted(r["starts_at"][:10] for r in prelims if r.get("starts_at"))
     date = dates[0] if dates else (t.date if isinstance(t.date, str) else None)
@@ -350,7 +359,9 @@ def process_tab(t, d):
     j_ach = pd.DataFrame(j_ach, columns=["name", "kind", "detail", "base", "prm_bonus", "format_adj"])
     j_ach["points"] = (j_ach.base + j_ach.prm_bonus + j_ach.format_adj).round(2)
     info["n_adjudicators"] = len(adjs)
-    return info, sp_df, sp_ach, j_ach
+    # placeholder names ("Speaker 1", "Swing") count for tab ranks above but are not people
+    drop = lambda df: df[~df.name.fillna("").str.match(PLACEHOLDER)]
+    return info, drop(sp_df), drop(sp_ach), drop(j_ach)
 
 
 def main():
