@@ -4,35 +4,55 @@ ABPDC (Australian) 2023,https://abpdc2023.calicotab.com/abpdc2023/,BP,Oceania,S-
 ABPDC (Australian) 2024,https://abpdc2024.calicotab.com/abpdc2024/,BP,Oceania,S-AA,J-B,False,True,2024-09-07,tab,6.0,api,548.0,52.0,True,31.0
 ABPDC (Australian) 2025,https://abpdc25.calicotab.com/abpdc2025/,BP,Oceania,S-AA,J-C,False,True,2025-10-04,tab,6.0,api,780.0,68.0,True,39.0
 ABPDC (Australian) 2026,https://abpdc2026.calicotab.com/abpdc2026/,BP,Oceania,S-AA,J-B,False,True,2026-09-26,tab,6.0,api,797.0,72.0,True,41.0
+ANU Equinox 2024,https://anu2024.calicotab.com/anuequinox2024/,BP,Oceania,S-B,J-E,False,True,2024-08-31,tab,5.0,page,142.0,16.0,True,0.0
+ANU Open 2026,https://anuopen2026.calicotab.com/anuopen2026/,Australs,Oceania,S-B,J-E,False,True,2026-04-25,tab,5.0,api,196.0,14.0,True,77.0
 ANU Pre-Australs 2021,https://anutabs2021.calicotab.com/pa21/,Australs,Oceania,S-AA+,J-C,False,True,2021-12-18,tab,5.0,api,511.0,37.0,True,48.0
 ANU Pre-Australs 2025,https://anupe2025.calicotab.com/anupa2025/,Australs,Oceania,S-A+,J-C,False,True,2025-06-14,tab,5.0,api,327.0,24.0,True,29.0
 ANU Pre-Australs 2026,https://anupreaustrals2026.calicotab.com/anupreaustrals2026/,Australs,Oceania,S-A,J-C,False,True,2026-05-30,tab,5.0,api,263.0,19.0,True,25.0
+ANU Pre-Easters 2026,https://anupreeasters2026.calicotab.com/anupreeasters2026/,Australs,Asia,S-B,J-B,False,True,2026-03-21,tab,5.0,api,400.0,30.0,True,28.0
 ANU Spring 2021,https://anu.calicotab.com/spring21/,BP,Oceania,S-AAA,J-B,False,True,2021-06-18,tab,6.0,api,737.0,81.0,True,104.0
+ANU Spring 2022,https://spring2022.calicotab.com/_/,BP,Oceania,S-B,J-C,False,True,2022-10-14,sheet,7.0,api,275.0,24.0,True,17.0
 ANU Spring 2023,https://anuspring2023.calicotab.com/anuspring2023/,BP,Oceania,S-AA,J-C,False,True,2023-11-17,tab,6.0,api,401.0,43.0,True,59.0
 ANU Spring 2024,https://anuspring2024.calicotab.com/ANUSpring2024/,BP,Oceania,S-A,J-C,False,True,2024-11-23,tab,5.0,page,209.0,22.0,True,0.0
 ANU Spring 2025,https://anuspring2025.calicotab.com/anuspring2025/,BP,Oceania,S-AA,J-E,False,True,2025-11-15,tab,5.0,api,474.0,51.0,True,34.0
 ANU Spring 2026,https://anuspring2026.calicotab.com/anuspring2026/,BP,Oceania,S-A,J-B,False,True,2026-11-21,tab,5.0,api,597.0,67.0,True,58.0
 ANU Summer 2021,https://anu.calicotab.com/summer2021/,Australs,Oceania,S-A+,J-C,False,True,2021-07-31,tab,5.0,api,340.0,24.0,True,49.0
 ANU Winter 2022,https://anuwinter22.calicotab.com/anuwinter22/,BP,Oceania,S-A+,J-E,False,True,2022-07-08,tab,6.0,api,611.0,69.0,True,44.0
+Aberdeen Pre-EUDC 2026,https://aberdeenpreeudc26.calicotab.com/_/,BP,IONA,S-B,J-E,False,True,2026-07-18,tab,5.0,api,601.0,64.0,True,51.0
 Amsterdam Pre-EUDC 2026,https://amsterdampre2026.calicotab.com/amsterdampre2026/,BP,Europe,S-A+,J-C,False,True,2026-07-24,tab,5.0,api,377.0,40.0,True,38.0
+Asia E-Debate 2021,https://midp.calicotab.com/aedc2021/,BP,Asia,S-B,J-E,False,True,2021-05-09,final ballots,4.0,api,340.0,48.0,True,17.0
 Asian ODC BP 2022,https://aodcbp22.calicotab.com/aodcbp22/,BP,Asia,S-A,J-B,False,True,2022-04-22,tab,6.0,api,1321.0,113.0,True,72.0
 Astana EUDC 2020,https://eudc2020.calicotab.com/eudc2020/,BP,Europe,S-AA,J-AAA+,True,True,2020-07-01,placeholder,9.0,api,2997.0,168.0,True,217.0
 Astana Open 2023,https://astanaopen.calicotab.com/_/,BP,Europe,S-AA,J-AA,False,True,2023-07-28,tab,5.0,api,603.0,64.0,True,48.0
+Ateneo DO Pre-UADC 2025,https://ado2025.calicotab.com/ado2025/,AP,Asia,S-B,J-E,False,True,2025-04-12,tab,5.0,api,720.0,51.0,True,45.0
+Ateneo IV Pre-Worlds 2023,https://aivpreworlds2023.calicotab.com/aivpw2023/,BP,Asia,S-B,J-E,False,True,2023-11-19,final ballots,5.0,api,536.0,56.0,True,53.0
 Athens IV 2024,https://athensiv2024.calicotab.com/athensiv2024/,BP,Europe,S-A,J-A,False,True,2024-05-18,sheet,5.0,api,318.0,32.0,True,35.0
 Athens IV 2025,https://athensiv2025.calicotab.com/_/,BP,Europe,S-A,J-C,False,True,2025-12-13,tab,5.0,api,393.0,40.0,True,27.0
+Auckland IV 2024,https://aucklandiv24.calicotab.com/aucklandiv24/,BP,Oceania,S-B,J-C,False,True,2024-11-09,tab,5.0,api,331.0,36.0,True,29.0
 Auckland Rumble 2023,https://aucklandrumble2023.calicotab.com/aucklandrumble2023/,BP,Oceania,S-A,J-C,False,True,2023-09-30,tab,5.0,api,238.0,27.0,True,24.0
 BAC (Brickfields Asia) DO 2023,https://bacdebateclub2023.calicotab.com/bacdo23/,BP,Asia,S-A,J-C,False,True,2023-08-18,tab,5.0,api,622.0,64.0,True,42.0
 Bali ABP 2022,https://edudriftbackup.calicotab.com/abp2022/,BP,Asia,S-A+,J-A,True,True,2023-01-09,tab,6.0,api,1003.0,85.0,True,47.0
 Bali UADC 2026,https://edudrift.calicotab.com/uadc2026/,AP,Asia,S-A,J-A,True,True,2026-06-02,tab,8.0,api,1630.0,68.0,True,79.0
+Baltic BP Open 2023,https://sserigadebating.calicotab.com/balticopen2023/,BP,Europe,S-B,J-C,False,True,2023-03-04,tab,4.0,api,319.0,40.0,True,26.0
 Bates NAUDC 2023,https://naudc2023.calicotab.com/naudc2023/,BP,North America,S-AA,J-AA,True,True,2023-04-07,tab,6.0,api,958.0,80.0,True,59.0
 Bates Pro-Am 2021,https://bates2021.calicotab.com/bates2021/,BP,North America,S-A,J-B,False,True,2021-01-22,tab,5.0,page,857.0,88.0,True,0.0
 Belgrade Open 2022,https://open-communication.calicotab.com/belgrade2022/,BP,Europe,S-AA,J-B,False,True,2022-10-28,sheet,5.0,page,398.0,40.0,True,0.0
+Belgrade Open 2023,https://opencommunication.calicotab.com/belgradeopen2023/,BP,Europe,S-B,J-C,False,True,2023-11-19,final ballots,5.0,api,278.0,28.0,True,27.0
+Belgrade Open 2024,https://open-communication-2024.calicotab.com/belgradeopen2024/,BP,Europe,S-B,J-C,False,True,2024-11-02,tab,5.0,api,360.0,36.0,True,27.0
+Belgrade Open 2026,https://open-communication-2026.calicotab.com/bgopen2026/,BP,Europe,S-B,J-C,False,True,2026-05-16,sheet,5.0,api,423.0,44.0,True,25.0
 Belgrade WUDC 2022,https://wudc2022.calicotab.com/wudc/,BP,WUDC,S-WUDC,J-WUDC,True,True,2022-07-19,tab,9.0,api,6386.0,363.0,True,324.0
 Berkeley IV 2024,https://berkeleyiv2024.calicotab.com/berkeleyiv24/,BP,North America,S-A,J-C,False,True,2024-03-16,sheet,5.0,api,536.0,57.0,True,68.0
+Berkeley IV 2025,https://berkeleyiv25.calicotab.com/UCBIV25/,BP,North America,S-B,J-C,False,True,2025-03-08,tab,5.0,api,557.0,56.0,True,44.0
 Berkeley IV 2026,https://berkeleyiv2026.calicotab.com/berkeleyiv26/,BP,North America,S-A,J-C,False,True,2026-04-04,tab,5.0,api,629.0,64.0,True,43.0
 Berlin IV 2020,https://berlinonlineiv2020.calicotab.com/bivonline2020/,BP,Europe,S-A,J-A,False,True,2020-07-01,placeholder,5.0,api,672.0,68.0,True,60.0
+Berlin Open 2026,https://berlinopen2026.calicotab.com/berlinopen2026/,BP,Europe,S-B,J-E,False,True,2026-10-17,tab,5.0,api,350.0,36.0,True,21.0
 Black Sea EUDC 2023,https://eudc2023.calicotab.com/_/,BP,Europe,S-AAA,J-AAA+,True,True,2023-08-20,tab,9.0,api,2681.0,151.0,True,140.0
 Brazil Open 2025,https://brazilopen2025.calicotab.com/brazilopen2025/,BP,Latin America,S-A,J-C,False,True,2025-05-31,tab,5.0,api,443.0,46.0,True,91.0
+Bristol Open 2023,https://bristolopen2023.calicotab.com/_/,BP,IONA,S-B,J-B,False,True,2023-04-28,tab,5.0,api,200.0,20.0,True,18.0
+Budapest Pre-EUDC 2025,https://bdpstdebate.calicotab.com/pre-eudc-2025/,BP,Europe,S-B,J-C,False,True,2025-06-21,tab,5.0,api,310.0,32.0,True,25.0
+Budapest Pre-EUDC 2026,https://budapestpreeudc26.calicotab.com/budapest-preeudc-2026/,BP,Europe,S-B,J-C,False,True,2026-07-01,tab,5.0,api,290.0,32.0,True,47.0
+CMUDE 2023,https://cmude2023.calicotab.com/cmude2023/,BP,Latin America,S-B,J-B,True,True,2023-07-14,tab,9.0,api,2392.0,134.0,True,138.0
+CMUDE 2025,https://cmude2025.calicotab.com/open/,BP,Latin America,S-B,J-A,True,True,2025-07-14,tab,9.0,api,2450.0,139.0,True,140.0
 Cambridge IV 2021,https://cambridgeiv2021.herokuapp.com/camiv/,BP,IONA,S-AA+,J-AA+,False,False,,,,,,,,
 Cambridge IV 2022,https://cambridgeivfinal.calicotab.com/2022/,BP,IONA,S-AAA,J-AA,False,True,2022-11-07,final ballots,5.0,api,695.0,72.0,True,66.0
 Cambridge IV 2023,https://cambridgeiv2023.calicotab.com/_/,BP,IONA,S-A+,J-A+,False,True,2023-10-29,final ballots,5.0,api,425.0,44.0,True,44.0
@@ -41,21 +61,37 @@ Cambridge IV 2025,https://cambridgeiv2025.calicotab.com/_/,BP,IONA,S-AA+,J-AA,Fa
 Cambridge IV 2026,https://cambridgeiv2026.calicotab.com/cambridge2026/,BP,IONA,S-AA,J-AA+,False,True,2026-11-14,tab,5.0,api,839.0,84.0,True,52.0
 Cambridge Mini 2024,https://cambridgemini2024.calicotab.com/camini2024/,BP,IONA,S-A+,J-B,False,True,2024-12-14,tab,4.0,api,314.0,40.0,True,33.0
 Campbelltown Australs 2022,http://australs2022.calicotab.com/australs2022/,Australs,Oceania,S-AA+,J-A+,True,True,2022-11-24,tab,8.0,api,1031.0,44.0,True,79.0
+Canadian BP Champs 2020,https://cuds.calicotab.com/bpchamps2020/,BP,North America,S-B,J-A,False,True,2020-07-01,placeholder,5.0,api,283.0,48.0,True,49.0
+Canadian UDC 2024,https://cudcwaterloo.calicotab.com/cudc2024/,BP,North America,S-B,J-C,False,True,2024-11-23,tab,5.0,api,629.0,64.0,True,51.0
+Canadian UDC 2025,https://cudchalifax.calicotab.com/CUDC2025/,BP,North America,S-B,J-E,False,True,2025-11-22,tab,5.0,api,581.0,60.0,True,41.0
+Capitalism IV 2024,https://capitalismiv2024.calicotab.com/capitalismiv2024/,BP,Oceania,S-B,J-C,False,True,2024-11-16,tab,6.0,api,326.0,30.0,True,28.0
+Carleton BP Champs 2022,https://carletonbpchamps.calicotab.com/bpchamps2022/,BP,North America,S-B,J-C,False,True,2022-11-25,tab,5.0,api,358.0,36.0,True,41.0
 Champagne IV 2023,https://champagneiv2023.calicotab.com/_/,BP,Europe,S-A,J-A,False,True,2023-04-14,tab,5.0,api,465.0,48.0,True,38.0
+Champagne IV 2024,https://champagneiv2024.calicotab.com/champagneiv2024/,BP,Europe,S-B,J-B,False,True,2024-04-18,tab,5.0,api,550.0,56.0,True,32.0
+Charity Fantasy Open (3) 2023,https://cfo3.calicotab.com/CFO3/,BP,IONA,S-B,J-C,False,True,2023-09-22,tab,4.0,api,211.0,28.0,True,27.0
 Chicago Open 2022,https://chicagoopen.calicotab.com/chicagoopen/,BP,North America,S-A+,J-A,False,True,2022-06-24,tab,5.0,api,528.0,56.0,True,42.0
+Colgate Open 2023,https://colgate2023.calicotab.com/colgate2023/,BP,North America,S-B,J-B,False,True,2023-03-24,tab,5.0,api,275.0,28.0,True,25.0
 Columbia IV 2025,https://columbiaiv2025.calicotab.com/columbiaiv2025/,BP,North America,S-A+,J-A+,False,True,2025-10-04,tab,5.0,api,787.0,83.0,True,83.0
 Copenhagen EUDC 2025,https://eudc2025.calicotab.com/_/,BP,Europe,S-AA+,J-AAA,True,True,2025-08-04,tab,9.0,api,3218.0,180.0,True,183.0
 Copenhagen Online Open 2026,https://copenhagenonline26.calicotab.com/_/,BP,Europe,S-A,J-C,False,True,2026-02-07,tab,5.0,api,655.0,68.0,True,59.0
+Copenhagen Open 2024,https://copenhagen2024.calicotab.com/copenhagen2024/,BP,Europe,S-B,J-A,False,True,2024-02-03,sheet,5.0,api,755.0,76.0,True,46.0
 Copenhagen Open 2025,https://copenhagenopen25.calicotab.com/_/,BP,Europe,S-A,J-A,False,True,2025-02-01,tab,5.0,,0.0,68.0,True,47.0
+Cornell IV 2022,https://cornelliv.calicotab.com/cornell2022/,BP,North America,S-B,J-C,False,True,2022-09-30,tab,5.0,api,678.0,68.0,True,45.0
 DK Wien Invitational Mini 2023,https://dkwieninvitational.calicotab.com/dkwienmini23/,BP,Europe,S-AA,J-C,False,True,2023-07-21,tab,4.0,api,219.0,30.0,True,33.0
 DTU Monsoons 2024,https://dtumonsoons2024.calicotab.com/dtumonsoons2024/,BP,Asia,S-A,J-B,False,True,2024-08-17,tab,5.0,api,1125.0,115.0,True,125.0
+DTU Summers Pre-UADC 2025,https://dtusummers2025.calicotab.com/dtusummers2025/,AP,Asia,S-B,J-C,False,True,2025-05-10,tab,5.0,api,884.0,63.0,True,112.0
+DU DDUC Vitark 2024,https://vitark2024.calicotab.com/vitark2025/,BP,Asia,S-B,J-E,False,True,2025-03-21,tab,5.0,api,373.0,40.0,True,32.0
 Dartmouth USUDC 2025,https://usudc2025.calicotab.com/_/,BP,North America,S-AA,J-A,False,True,2025-03-01,tab,5.0,api,797.0,80.0,True,74.0
+Dialectica Pre-UADC 2026,https://dialectica.calicotab.com/dialectica2026/,AP,Asia,S-B,J-C,False,True,2026-05-23,tab,5.0,api,1123.0,76.0,True,115.0
+Diliman AP 2025,https://dilimanap2025.calicotab.com/dilimanap2025/,AP,Asia,S-B,J-E,False,True,2025-05-24,tab,5.0,api,651.0,45.0,True,49.0
 Diliman Debate Open 2022,https://dilimandebateopen.calicotab.com/ddo2022/,BP,Asia,S-A,J-A,False,True,2022-12-10,tab,4.0,api,814.0,110.0,True,77.0
 Diliman Debate Open 2023,https://dilimandebateopen.calicotab.com/ddo23/,BP,Asia,S-AA,J-C,False,True,2023-11-25,tab,5.0,api,1306.0,140.0,True,78.0
 Diliman IV 2024,https://dilimanintervarsity.calicotab.com/2024/,BP,Asia,S-A+,J-B,False,True,2024-12-07,tab,5.0,api,554.0,61.0,True,43.0
 Diliman Pre-ABP 2023,https://dilimandebating.calicotab.com/dilimanpreabp23/,BP,Asia,S-A+,J-C,False,True,2023-09-01,tab,5.0,api,894.0,93.0,True,75.0
 Diliman Pre-ABP 2025,https://dilimanpreabp25.calicotab.com/dilimanpreabp25/,BP,Asia,S-A,J-B,False,True,2025-08-23,tab,5.0,api,788.0,82.0,True,81.0
+Diliman Pre-ABP 2026,https://dilimandebating2026.calicotab.com/preabp/,BP,Asia,S-B,J-D,False,True,2026-08-01,tab,5.0,api,668.0,68.0,True,64.0
 Diliman Pre-UADC 2024,https://dilimanpreuadc.calicotab.com/dpuadc2024/,AP,Asia,S-A+,J-C,False,True,2024-05-17,tab,5.0,api,1147.0,79.0,True,88.0
+Diliman Pre-UADC 2026,https://diliman26.calicotab.com/preuadc/,AP,Asia,S-B,J-C,False,True,2026-05-09,sheet,5.0,api,810.0,56.0,True,71.0
 Diliman Pre-WUDC 2025,https://dpwudc2025.calicotab.com/dpwudc2025/,BP,Asia,S-A,J-B,False,True,2025-11-29,tab,5.0,api,439.0,47.0,True,38.0
 Doxbridge I 2020,https://doxbridge-1.calicotab.com/doxbridge/,BP,IONA,S-AA,J-A+,False,True,2020-07-01,placeholder,4.0,api,623.0,80.0,True,44.0
 Doxbridge II 2020,https://doxbridge-2.calicotab.com/doxbridge2/,BP,IONA,S-AA,J-AAA,False,True,2020-07-01,placeholder,5.0,api,1370.0,140.0,True,75.0
@@ -65,25 +101,42 @@ Doxbridge Pre-WUDC 2022,https://doxbridge-prewudc.calicotab.com/prewudc/,BP,IONA
 Doxbridge Worlds (Eastern) 2021,https://doxbridge-worlds.calicotab.com/east/,BP,IONA,S-A+,J-E,False,True,2021-07-01,placeholder,9.0,api,1391.0,80.0,True,43.0
 Doxbridge Worlds (Outrounds) 2021,https://doxbridge-worlds.calicotab.com/unified/,BP,IONA,S-AAA,J-AA,False,True,2021-07-01,placeholder,0.0,,0.0,0.0,True,56.0
 Doxbridge Worlds (Western) 2021,https://doxbridge-worlds.calicotab.com/west/,BP,IONA,S-AA,J-D,False,True,2021-07-01,placeholder,9.0,api,2176.0,123.0,True,65.0
+Drexel Open 2023,https://drexelopen2023.calicotab.com/_/,BP,North America,S-B,J-A,False,True,2023-07-28,tab,5.0,api,411.0,42.0,True,54.0
 Drexel Open 2024,https://drexel2024.calicotab.com/drexel2024/,BP,North America,S-A,J-C,False,True,2024-06-14,tab,5.0,api,445.0,45.0,True,47.0
+Drexel Open 2025,https://drexelopen2025.calicotab.com/drexel25/,BP,North America,S-B,J-C,False,True,2025-03-22,tab,5.0,api,313.0,32.0,True,21.0
 Drexel Pre-WUDC 2025,https://drexelprewudc2025.calicotab.com/_/,BP,North America,S-A+,J-A+,False,True,2025-08-23,tab,5.0,api,438.0,47.0,True,45.0
+Duke Open 2022,https://dukeopen2022.calicotab.com/duke2022/,BP,North America,S-B,J-B,False,True,2022-04-08,tab,5.0,api,390.0,40.0,True,32.0
+Durham IV 2021,https://durhamiv2021.calicotab.com/iv/,BP,IONA,S-B,J-A,False,True,2021-11-19,tab,5.0,api,429.0,44.0,True,81.0
+Durham IV 2022,https://durhamiv2022.calicotab.com/_/,BP,IONA,S-B,J-C,False,True,2022-11-18,tab,5.0,api,276.0,28.0,True,38.0
+Durham IV 2023,https://durhamiv2023.calicotab.com/durhamiv2023/,BP,IONA,S-B,J-E,False,True,2023-11-24,tab,5.0,api,311.0,32.0,True,28.0
+Durham IV 2025,https://durhamiv2025.calicotab.com/durhamiv2025/,BP,IONA,S-B,J-E,False,True,2025-11-29,tab,5.0,api,440.0,44.0,True,36.0
 Dutch EUDC 2026,https://eudc2026.calicotab.com/_/,BP,Europe,S-AAA,J-AAA,True,True,2026-07-27,tab,9.0,page,3227.0,179.0,True,0.0
+EUDC Challenge IV 2021,https://tabtastic.calicotab.com/eudcchallenge2021/,BP,Europe,S-B,J-C,False,True,2021-07-03,tab,3.0,api,216.0,36.0,True,24.0
 Earlsfort Open 2021,https://earlsfortopen2021.calicotab.com/earlsfortopen2021/,BP,IONA,S-A,J-C,False,True,2021-07-24,tab,4.0,api,209.0,28.0,True,32.0
 Earlsfort Open 2023,https://earlsfort2023.calicotab.com/_/,BP,IONA,S-AA,J-A,False,True,2023-07-07,tab,5.0,api,500.0,52.0,True,38.0
+Earlsfort Open 2024,https://earlsfort2024.calicotab.com/earslfort2024/,BP,IONA,S-B,J-B,False,True,2024-10-19,tab,5.0,api,337.0,35.0,True,29.0
 East Malaysia Open 2024,https://muhib.calicotab.com/EMO/,BP,Asia,S-A,J-C,False,True,2024-08-03,tab,4.0,api,753.0,96.0,True,50.0
+Easters 2021,https://onlineeasters2021.calicotab.com/onlineeasters2021/,Australs,Oceania,S-B,J-A,False,True,2021-04-02,tab,6.0,api,841.0,50.0,True,74.0
 Economics Open 2021,https://tabtastic.calicotab.com/econopen/,BP,IONA,S-A,J-E,False,True,2021-04-10,tab,4.0,api,341.0,44.0,True,34.0
 Edinburgh Cup 2022,https://edinburgh.calicotab.com/edcup22/,BP,IONA,S-A,J-A,False,True,2022-02-25,tab,5.0,api,380.0,41.0,True,43.0
+Edinburgh Open 2023,https://edidebates.calicotab.com/edopen23/,BP,IONA,S-B,J-B,False,True,2023-03-24,tab,5.0,api,279.0,28.0,True,30.0
+Erasmus Rotterdam Open 2023,https://ero2023.calicotab.com/_/,BP,Europe,S-B,J-B,False,True,2023-05-05,tab,5.0,api,426.0,44.0,True,28.0
 Erasmus Rotterdam Open 2024,https://ero2024.calicotab.com/ERO2024/,BP,Europe,S-A,J-C,False,True,2024-06-01,sheet,5.0,api,320.0,32.0,True,27.0
+Eristic BP 2024,https://dialectica.calicotab.com/Eristic2024/,BP,Asia,S-B,J-C,False,True,2024-11-02,tab,5.0,api,896.0,95.0,True,68.0
 European Round Robin 2026,https://europeanroundrobin26.calicotab.com/err26/,BP,Europe,S-AA+,J-C,False,True,2026-05-30,tab,5.0,api,160.0,16.0,True,13.0
+Father Roger Guindon Cup 2024,https://guindon2024.calicotab.com/guindon2024/,BP,Asia,S-B,J-C,False,True,2024-01-26,tab,5.0,api,599.0,60.0,True,36.0
+GLC Mumbai Debate 2021,https://glc2021.calicotab.com/glc2021/,BP,Asia,S-B,J-B,False,True,2021-04-25,final ballots,5.0,api,675.0,71.0,True,73.0
 Glasgow Ancients 2022,https://glasgowancients2022.calicotab.com/2022/,BP,IONA,S-A,J-B,False,True,2022-04-01,tab,5.0,api,437.0,44.0,True,41.0
 Glasgow Ancients 2023,https://guu2023.calicotab.com/ancients2023/,BP,IONA,S-AA,J-B,False,True,2023-04-06,tab,5.0,api,388.0,40.0,True,33.0
 Glasgow Ancients 2024,https://glasgowancients24.calicotab.com/_/,BP,IONA,S-AA,J-A,False,True,2024-04-04,tab,5.0,api,472.0,48.0,True,35.0
 Glasgow Ancients 2025,https://glasgowancients2025.calicotab.com/glasgowancients2025/,BP,IONA,S-A+,J-B,False,True,2025-04-12,tab,5.0,api,480.0,48.0,True,34.0
 Glasgow Ancients 2026,https://glasgowancients2026.calicotab.com/glasgowancients2026/,BP,IONA,S-AA,J-C,False,True,2026-04-11,tab,5.0,api,477.0,48.0,True,39.0
 Glasgow EUDC 2024,https://eudc2024.calicotab.com/_/,BP,IONA,S-AA+,J-AAA+,True,True,2024-07-29,tab,9.0,api,3300.0,184.0,True,162.0
+Glasgow Summer Cup 2022,https://summercup2022.calicotab.com/_/,BP,IONA,S-B,J-B,False,True,2022-07-01,tab,5.0,api,349.0,36.0,True,41.0
 Glasgow Summer Cup 2023,https://glasgowsummer2023.calicotab.com/_/,BP,IONA,S-AA,J-A+,False,True,2023-07-14,tab,5.0,api,589.0,60.0,True,42.0
 Glasgow Summer Cup 2024,https://glasgowsummer2024.calicotab.com/_/,BP,IONA,S-A+,J-AA,False,True,2024-07-13,tab,5.0,api,587.0,62.0,True,59.0
 Glasgow Summer Cup 2025,https://glasgowsummercup2025.calicotab.com/glasgowsummercup2025/,BP,IONA,S-A,J-A,False,True,2025-07-19,tab,5.0,api,575.0,60.0,True,43.0
+Glasgow Summer Cup 2026,https://glasgowsummercup2026.calicotab.com/glasgowsummercup2026/,BP,Europe,S-B,J-C,False,True,2026-05-30,tab,5.0,api,478.0,52.0,True,46.0
 Guangzhou UADC 2025,https://edudrift.calicotab.com/uadc2025/,AP,Asia,S-AA,J-A,True,True,2025-06-03,tab,8.0,api,1293.0,54.0,True,61.0
 HWS IV 2021,https://hwsiv2021.calicotab.com/iv/,BP,North America,S-A+,J-A,False,True,2021-10-28,tab,6.0,page,673.0,57.0,True,0.0
 HWS RR 2020,https://people.hws.edu/barnes/hwsrr/images/tabs/RR-Tab-2020.pdf,BP,North America,S-AA,,False,False,,,,,,,,
@@ -98,6 +151,7 @@ HWS USUDC 2022,https://usudc2022.calicotab.com/usudc2022/,BP,North America,S-A+,
 HWS USUDC 2023,https://usudc2023.calicotab.com/usudc2023/,BP,North America,S-A,J-A+,False,True,2023-10-20,tab,8.0,api,1189.0,76.0,True,60.0
 Hanoi ABP 2021,https://abp2021.calicotab.com/abp2021/,BP,Asia,S-A+,J-AAA,True,True,2021-10-23,tab,8.0,api,2836.0,182.0,True,137.0
 Hanoi ABP 2026,https://abp2026.calicotab.com/abp2026/,BP,Asia,S-A,J-AA,True,True,2026-08-23,tab,8.0,api,1768.0,112.0,True,104.0
+Hansraj PD 2024,https://hansrajpd2024.calicotab.com/hansrajpd2024/,BP,Asia,S-B,J-E,False,True,2024-03-17,final ballots,5.0,api,469.0,48.0,True,63.0
 Hart House IV 2020,https://hhiv2020.calicotab.com/hhiv2020/,BP,North America,S-A+,J-A+,False,True,2020-10-17,tab,5.0,api,1085.0,111.0,True,156.0
 Hart House IV 2021,https://hhiv2021.calicotab.com/HHIV2021/,BP,North America,S-AA,J-A+,False,True,2021-10-15,tab,5.0,api,975.0,104.0,True,134.0
 Hart House IV 2022,https://hhiv2022.calicotab.com/hhiv2022/,BP,North America,S-A,J-A,False,True,2022-10-13,tab,5.0,api,755.0,76.0,True,131.0
@@ -108,32 +162,58 @@ Hart House IV 2026,https://harthouseiv26.calicotab.com/hhiv2026/,BP,North Americ
 Hit-U (Hitotsubashi) IV 2025,https://hituiv2025.calicotab.com/hituiv2025/,BP,Asia,S-A+,J-C,False,True,2025-11-01,tab,5.0,api,415.0,44.0,True,23.0
 Hungarian SDA Pre-WUDC 2024,https://hsda2024.calicotab.com/hsda2024/,BP,Europe,S-AA,J-C,False,True,2024-11-30,tab,5.0,api,378.0,38.0,True,45.0
 Hypothetical Open 2023,https://hypotheticalopen.calicotab.com/_/,BP,IONA,S-A,J-B,False,True,2023-02-17,tab,4.0,page,374.0,49.0,True,0.0
+Hypothetical Open 2024,https://hypotheticalopen.calicotab.com/2/,BP,IONA,S-B,J-E,False,True,2024-01-26,tab,4.0,api,274.0,36.0,True,35.0
 IIT Bombay Debate (13th) 2021,https://13iitdebate.calicotab.com/13-IITB-Debate/,BP,Asia,S-A,J-AA,False,True,2021-10-15,tab,5.0,api,1186.0,123.0,True,107.0
+IIT Bombay Debate (14th) 2022,https://iitbombaydebate2022.calicotab.com/iitbombaydebate2022/,BP,Asia,S-B,J-A,False,True,2022-10-28,tab,5.0,page,893.0,91.0,True,0.0
+IIUM Open 2024,https://iiuminterschooldebatingchampionship2023.calicotab.com/iiumopen2024/,BP,Asia,S-B,J-E,False,True,2024-12-21,tab,4.0,api,447.0,56.0,True,32.0
+Ilocos Norte IV 2022,https://iniv2022.calicotab.com/iniv2022/,BP,Asia,S-B,J-D,False,True,2022-02-06,final ballots,4.0,api,1154.0,152.0,True,87.0
+Imperial ChatGPT Open 2024,https://imperialchatgptopen2024.calicotab.com/chatgpt2024/,BP,IONA,S-B,J-C,False,True,2024-04-26,tab,5.0,api,162.0,18.0,True,21.0
 Imperial IV 2021,https://imperialiv2021.netlify.app/2021/,BP,IONA,S-AA,J-A,False,True,2021-07-01,placeholder,5.0,page,998.0,105.0,False,0.0
 Imperial IV 2022,https://imperialiv2022.calicotab.com/_/,BP,IONA,S-AA+,J-AA,False,True,2022-07-08,tab,5.0,api,1062.0,106.0,True,64.0
 Imperial IV 2023,https://iv.imperialdebating.org/2023/,BP,IONA,S-A,J-B,False,True,2023-02-25,approximate,5.0,page,314.0,34.0,False,0.0
 Imperial IV 2024,https://imperialiv24.calicotab.com/impiv24/,BP,IONA,S-A+,J-B,False,True,2024-07-20,tab,5.0,api,418.0,44.0,True,34.0
 Imperial IV 2025,https://imperialiv25.calicotab.com/_/,BP,IONA,S-A,J-C,False,True,2025-07-26,tab,5.0,api,311.0,32.0,True,26.0
+Imperial IV 2026,https://imperialiv2026.calicotab.com/imperialiv2026/,BP,IONA,S-B,J-C,False,True,2026-07-18,tab,5.0,api,235.0,24.0,True,28.0
+Imperial In-Person Open 2021,https://imperialinpersonopen2021.netlify.app/2021/,BP,IONA,S-B,J-C,False,True,2021-07-01,placeholder,4.0,page,91.0,13.0,False,0.0
 Imperial Online Open 2025,https://imperialonlineopen2025.calicotab.com/imperialonlineopen2025/,BP,IONA,S-A+,J-A+,False,True,2025-04-19,tab,5.0,api,531.0,54.0,True,51.0
 Imperial Open 2021,https://imperialopen2021.netlify.app/2021/,BP,IONA,S-A,J-C,False,True,2021-07-01,placeholder,5.0,page,466.0,51.0,False,0.0
 Imperial Pre-WUDC 2025,https://imperialprewudc.calicotab.com/imperialprewudc2025/,BP,IONA,S-AA,J-A,False,True,2025-11-29,tab,5.0,api,649.0,68.0,True,60.0
+India ABP Fundraiser 2025,https://dialectica.calicotab.com/indiaabpfundraiser/,BP,Asia,S-B,J-C,False,True,2025-08-30,tab,5.0,api,935.0,100.0,True,77.0
+India Pre-WUDC 2026,https://dialectica.calicotab.com/indiaprewudc2026/,BP,Asia,S-B,J-C,False,True,2026-11-14,tab,5.0,api,674.0,73.0,True,48.0
 India WUDC Fundraiser 2023,https://indiawudcfundraiser.calicotab.com/_/,BP,Asia,S-AA,J-AA,False,True,2023-12-15,tab,4.0,api,648.0,88.0,True,82.0
+Indo-Pacific Pre-ABP 2024,https://ufd.calicotab.com/preabp24/,BP,Asia,S-B,J-C,False,True,2024-08-31,tab,5.0,api,526.0,56.0,True,58.0
+Inner Temple IV 2025,https://inneriv25.calicotab.com/InnerIV25/,BP,IONA,S-B,J-C,False,True,2025-02-01,tab,4.0,api,173.0,24.0,True,28.0
+Inner Temple IV 2026,https://innertemple26.calicotab.com/harrisonplate/,BP,IONA,S-B,J-C,False,True,2026-01-31,tab,4.0,api,183.0,24.0,True,17.0
+Int. Christian U (Japan) T 2023,https://icut31.calicotab.com/icut31/,AP,Asia,S-B,J-B,False,True,2024-03-18,final ballots,6.0,api,891.0,50.0,True,46.0
+Intertext Pre-ABP 2023,https://intertext.calicotab.com/ipabp2023/,BP,Asia,S-B,J-D,False,True,2023-09-17,final ballots,5.0,api,544.0,55.0,True,63.0
+Intertext Pre-ABP 2024,https://intertext.calicotab.com/ipabp2024/,BP,Asia,S-B,J-E,False,True,2024-09-21,tab,4.0,api,274.0,36.0,True,62.0
+Intertext Pro-Am 2023,https://intertext.calicotab.com/ipado2023/,BP,Asia,S-B,J-C,False,True,2023-07-23,final ballots,4.0,api,439.0,56.0,True,36.0
+Israeli English Open 2024,https://idltournaments2024.calicotab.com/englishopen2024/,BP,Europe,S-B,J-C,False,True,2024-07-10,tab,3.0,api,192.0,32.0,True,28.0
+Israeli Mini Spring Challenge 2026,https://idltournaments2026.calicotab.com/minispringchallenge2026/,BP,Europe,S-B,J-E,False,True,2026-03-14,tab,4.0,api,184.0,25.0,True,21.0
 Istanbul Open 2026,https://tabserverofturkey.calicotab.com/istanbulopen26/,BP,Europe,S-A,J-B,False,True,2026-02-21,tab,5.0,api,428.0,44.0,True,26.0
 Jakarta Australs 2024,https://edudrift.calicotab.com/australs2024/,Australs,Oceania,S-AA+,J-AA+,True,True,2024-07-01,tab,8.0,api,1424.0,62.0,True,75.0
+Japan Debate Open 2023,https://edudrift.calicotab.com/jdo2023/,AP,Asia,S-B,J-C,False,True,2023-03-17,tab,5.0,api,549.0,38.0,True,47.0
 Johns Hopkins Open 2022,https://johnshopkinsopen2022.calicotab.com/jhu2022/,BP,North America,S-AA,J-A,False,True,2022-07-01,tab,5.0,api,785.0,86.0,True,60.0
 Johns Hopkins Pre-WUDC 2023,https://jhuprewudc2023.calicotab.com/jhuprewudc2023/,BP,North America,S-A,J-C,False,True,2023-11-24,tab,5.0,api,487.0,52.0,True,47.0
 KCL IV 2025,https://kcliv25.calicotab.com/kcliv25/,BP,IONA,S-A+,J-C,False,True,2025-11-01,tab,5.0,api,431.0,44.0,True,33.0
 KCL IV 2026,https://kcliv2026.calicotab.com/kcliv2026/,BP,IONA,S-A,J-C,False,True,2026-10-31,tab,5.0,api,468.0,48.0,True,42.0
 KCL Open 2021,https://kclopen2021.calicotab.com/kclopen2021/,BP,IONA,S-A,J-A,False,True,2021-06-19,tab,5.0,api,833.0,84.0,True,69.0
 KCL Open 2022,https://kclopen2022.calicotab.com/kclopen/,BP,IONA,S-A+,J-C,False,True,2022-06-18,tab,5.0,api,313.0,32.0,True,25.0
+KCL Open 2024,https://kclopen2024.calicotab.com/kclopen2024/,BP,IONA,S-B,J-A,False,True,2024-02-16,tab,5.0,api,485.0,51.0,True,57.0
 KCL Open 2025,https://kclopen25.calicotab.com/kclopen25/,BP,IONA,S-AA,J-A,False,True,2025-04-05,tab,5.0,api,584.0,60.0,True,49.0
 KCL Pre-EUDC 2025,https://kclopen2025.calicotab.com/kclpreeudc2025/,BP,IONA,S-AA,J-A+,False,True,2025-05-24,tab,5.0,api,616.0,64.0,True,77.0
+KCL Pro-Am 2021,https://kclproam.calicotab.com/kclpa21/,BP,IONA,S-B,J-A,False,True,2021-10-24,tab,3.0,api,377.0,64.0,True,43.0
 KCL Pro-Am 2022,https://kclproam2022.calicotab.com/kclpa2022/,BP,IONA,S-A,J-A,False,True,2022-11-26,tab,4.0,api,457.0,59.0,True,39.0
+KIDA (Korea) Open 2023,https://kidaopen2023.calicotab.com/kidaopen2023/,BP,Asia,S-B,J-E,False,True,2023-08-24,final ballots,4.0,page,223.0,28.0,True,0.0
+KIDA (Korea) Open 2026,https://kidaopen2026.calicotab.com/kidaopen2026/,BP,Asia,S-B,J-E,False,True,2026-08-19,tab,4.0,api,219.0,29.0,True,13.0
 KNUST Debate Open 2024,https://knustopen2024.calicotab.com/_/,BP,Africa,S-A,J-B,False,True,2024-10-19,tab,5.0,api,401.0,44.0,True,33.0
 Korea WUDC 2021,https://wudckorea.calicotab.com/2021/,BP,WUDC,S-WUDC,J-WUDC,True,True,2021-07-07,sheet,9.0,page,6521.0,368.0,True,0.0
 Krabi ABP 2024,https://edudrift.calicotab.com/abp2024/,BP,Asia,S-AA,J-A,True,True,2024-10-06,tab,6.0,api,960.0,80.0,True,68.0
 Krabi Australs 2023,https://krabiaustrals2023.calicotab.com/australs2023/,Australs,Oceania,S-AA+,J-AA+,True,True,2023-07-02,tab,8.0,api,1392.0,58.0,True,72.0
 Kuantan ABP 2025,https://iiumedc.calicotab.com/abp2025/,BP,Asia,S-A+,J-AA,True,True,2025-09-13,tab,6.0,api,1302.0,112.0,True,95.0
+Kyiv Open 2021,https://kyivopen2021.calicotab.com/kyiv/,BP,Europe,S-B,J-C,False,True,2021-10-29,tab,5.0,api,284.0,32.0,True,29.0
+Kyushu Debate Open 2024,https://qdo.calicotab.com/qdo2024/,BP,Asia,S-B,J-C,False,True,2024-08-17,tab,4.0,api,272.0,36.0,True,12.0
+LSE IV 2022,https://lsetabs.calicotab.com/lseiv2022/,BP,IONA,S-B,J-C,False,True,2022-10-27,tab,5.0,api,392.0,40.0,True,46.0
 LSE IV 2023,https://lsexiv.calicotab.com/lsexiv/,BP,IONA,S-A+,J-AA,False,True,2023-11-05,final ballots,5.0,api,674.0,68.0,True,60.0
 LSE IV 2024,https://lseiv2024.calicotab.com/_/,BP,IONA,S-A,J-A,False,True,2024-11-02,tab,5.0,page,589.0,60.0,True,0.0
 LSE IV 2025,https://lseiv2025.calicotab.com/lseiv2025/,BP,IONA,S-A+,J-B,False,True,2025-11-22,tab,5.0,api,658.0,68.0,True,63.0
@@ -144,39 +224,73 @@ LSE Open 2023,https://lseopen2023.calicotab.com/_/,BP,IONA,S-AA+,J-AA,False,True
 LSE Open 2024,https://lseopen2024.calicotab.com/lsexopen2024/,BP,IONA,S-AAA,J-A,False,True,2024-02-23,tab,5.0,api,785.0,80.0,True,65.0
 LSE Open 2025,https://lseopen2025.calicotab.com/_/,BP,IONA,S-AAA,J-A,False,True,2025-03-08,tab,5.0,api,752.0,76.0,True,46.0
 LSE Open 2026,https://lseopen2026.calicotab.com/_/,BP,IONA,S-AAA,J-A,False,True,2026-03-07,tab,5.0,api,889.0,89.0,True,66.0
+LUMS Pre-ABP 2024,https://lums.calicotab.com/lumspreabp2024/,BP,Asia,S-B,J-C,False,True,2024-08-24,tab,5.0,api,567.0,59.0,True,46.0
+Leiden Open 2023,https://leidenopen23.calicotab.com/leidenopen23/,BP,Europe,S-B,J-B,False,True,2023-03-03,tab,5.0,api,399.0,40.0,True,35.0
 Liverpool IV 2023,https://liverpool23.calicotab.com/Liverpool23/,BP,IONA,S-A,J-A,False,True,2023-03-10,tab,4.0,api,252.0,32.0,True,27.0
 Liverpool IV 2025,https://liverpool25.calicotab.com/liverpool25/,BP,IONA,S-A,J-C,False,True,2025-05-10,tab,4.0,api,338.0,44.0,True,38.0
+Liverpool IV 2026,https://liverpooliv2026.calicotab.com/liverpooliv2026/,BP,IONA,S-B,J-C,False,True,2026-05-09,tab,4.0,api,281.0,36.0,True,29.0
 Ljubljana IV 2022,https://tab.debate.si/lj-iv-22/,BP,Europe,S-A,J-C,False,True,2022-11-12,approximate,5.0,api,254.0,24.0,True,21.0
+Ljubljana Pre-WUDC 2025,https://tab.debate.si/lj-pre-wudc-25/,BP,Europe,S-B,J-E,False,False,,,,,,,,
+Lord Dorchester Cup 2026,https://dorchestercup2026.calicotab.com/dorchestercup2026/,BP,North America,S-B,J-E,False,True,2026-02-28,tab,5.0,api,310.0,32.0,True,27.0
+Macau Debate Open 2026,https://macaudebateopen26.calicotab.com/macau2026/,BP,Asia,S-B,J-B,False,True,2026-04-04,tab,5.0,api,678.0,68.0,True,28.0
+Macquarie Commonwealth DC 2026,https://mactabs2026.calicotab.com/cdc2026/,Australs,Oceania,S-B,J-C,False,True,2026-02-08,tab,5.0,api,147.0,10.0,True,15.0
+Macquarie Pre-Easters 2023,https://mactabs2023.calicotab.com/macpreeasters2023/,Australs,Oceania,S-B,J-C,False,True,2023-03-19,final ballots,5.0,api,136.0,10.0,True,15.0
+Macquarie Pro-Am 2025,https://mactabs2025.calicotab.com/macpa2025/,BP,Oceania,S-B,J-C,False,True,2025-10-18,tab,5.0,api,175.0,19.0,True,18.0
 Macquarie Pro-Am 2026,https://mactabs2026.calicotab.com/macproam26/,BP,Oceania,S-A,J-C,False,True,2026-08-01,tab,5.0,api,193.0,21.0,True,13.0
+Macquarie-UTS Easters 2023,https://easters2023.calicotab.com/easters2023/,Australs,Oceania,S-B,J-AA,False,True,2023-04-11,tab,6.0,api,1057.0,60.0,True,66.0
 Madrid EUDC 2021,https://eudc2021.calicotab.com/eudc2021/,BP,Europe,S-AA+,J-AAA+,True,True,2021-08-06,final ballots,9.0,api,2429.0,136.0,True,157.0
 Madrid WUDC 2023,https://wudc2023.calicotab.com/wudc/,BP,WUDC,S-WUDC,J-WUDC,True,True,2022-12-28,tab,9.0,api,4555.0,256.0,True,223.0
+Makiling Pre-ABP 2023,https://makdo.calicotab.com/makdo2023/,BP,Asia,S-B,J-E,False,True,2023-08-13,final ballots,4.0,api,420.0,56.0,True,33.0
 Malaysia ABP 2020,https://abp2020.calicotab.com/abp2020/,BP,Asia,S-AA,J-AA,True,True,2020-07-01,placeholder,6.0,api,1794.0,161.0,True,143.0
 Malaysia ABP 2023,https://midp.calicotab.com/mabp2023/,BP,Asia,S-A+,J-AA,True,True,2023-09-23,tab,6.0,api,911.0,76.0,True,63.0
+Malaysia Online DO 2025,https://modo.calicotab.com/modo2025/,BP,Asia,S-B,J-B,False,True,2025-03-08,tab,4.0,api,778.0,100.0,True,52.0
+Malaysia Pre-WUDC 2025,https://mapdebate.calicotab.com/mapwudc2025/,BP,Asia,S-B,J-C,False,True,2025-10-18,tab,5.0,api,384.0,40.0,True,39.0
 Malaysia UADC 2022,http://malaysiauadc2022.calicotab.com/malaysiauadc2022/,AP,Asia,S-A,J-AAA,True,True,2022-10-09,final ballots,8.0,api,2447.0,106.0,True,184.0
 Malaysia UADC 2023,https://malaysiauadc2023.calicotab.com/uadc2023/,AP,Asia,S-AA,J-AA,True,True,2023-06-25,final ballots,8.0,api,2603.0,114.0,True,228.0
 Manchester IV 2021,https://manchesteriv2021.netlify.app/2021/,BP,IONA,S-A+,J-C,False,True,2021-07-01,placeholder,5.0,page,750.0,77.0,False,0.0
+Manchester IV 2023,https://manchesteriv2023.calicotab.com/manchesteriv/,BP,IONA,S-B,J-B,False,True,2023-02-10,tab,5.0,api,319.0,32.0,True,24.0
 Manchester IV 2024,https://manchesteriv2024.calicotab.com/Manchester2024/,BP,IONA,S-A,J-B,False,True,2024-02-17,sheet,5.0,api,397.0,40.0,True,25.0
 Manchester IV 2025,https://manchesteriv25.calicotab.com/_/,BP,IONA,S-A,J-B,False,True,2025-02-22,tab,5.0,api,517.0,52.0,True,48.0
+Manchester IV 2026,https://manchesteriv2026.calicotab.com/manchesteriv2026/,BP,IONA,S-B,J-B,False,True,2026-02-21,tab,5.0,api,480.0,48.0,True,39.0
 Manila Pre-WUDC 2025,https://manilaprewudc.calicotab.com/manilaprewudc2025/,BP,Asia,S-A+,J-B,False,True,2025-10-25,tab,4.0,api,686.0,93.0,True,66.0
 McGill IV 2024,https://mcgilliv2024.calicotab.com/iv/,BP,North America,S-A+,J-A+,False,True,2024-03-01,tab,5.0,api,825.0,84.0,True,66.0
 McGill IV 2025,https://mdu.calicotab.com/mcgilliv25/,BP,North America,S-A,J-B,False,True,2025-03-14,tab,5.0,api,665.0,68.0,True,62.0
 McGill IV 2026,https://mcgilliv26.calicotab.com/mcgilliv26/,BP,North America,S-AA,J-A,False,True,2026-02-07,tab,5.0,api,825.0,84.0,True,59.0
 McGill NAUDC 2022,https://naudc2021.calicotab.com/_/,BP,North America,S-A+,J-AA+,True,True,2022-02-04,tab,6.0,api,874.0,76.0,True,64.0
+Melbourne Mini 2020,https://melbmini2020.calicotab.com/melbmini2020/,BP,Oceania,S-B,J-E,False,True,2020-12-17,tab,5.0,api,403.0,47.0,True,49.0
+Melbourne Mini 2026,https://melbtabs2026.calicotab.com/melbmini2026/,BP,Oceania,S-B,J-C,False,True,2026-10-10,tab,5.0,api,292.0,35.0,True,22.0
 Melbourne Open 2026,https://melbtabs2026.calicotab.com/MelbOpen2026/,Australs,Oceania,S-A+,J-E,False,True,2026-05-02,tab,5.0,api,326.0,24.0,True,27.0
 Melbourne x UNSW Pre-Australs 2026,https://melbtabs2026.calicotab.com/MelbxUNSWpa2026/,Australs,Oceania,S-A+,J-C,False,True,2026-06-20,tab,5.0,api,598.0,42.0,True,43.0
 Mexico NAUDC 2024,https://naudc2024.calicotab.com/naudc2024/,BP,North America,S-AA+,J-A,True,True,2024-03-28,tab,9.0,api,1355.0,76.0,True,55.0
+Middlebury IV 2024,https://middiv2024.calicotab.com/middiv24/,BP,North America,S-B,J-C,False,True,2024-04-13,tab,5.0,api,279.0,28.0,True,31.0
 Monash Australs 2020,https://australs2020.calicotab.com/australs2020/,Australs,Oceania,S-AA+,J-AA+,True,True,2020-07-12,tab,8.0,api,3084.0,132.0,True,181.0
+Monash Easters 2022,https://easters2022.calicotab.com/easters2022/,Australs,Oceania,S-B,J-A+,False,True,2022-04-19,tab,6.0,api,1099.0,64.0,True,70.0
 Monash Pre-Australs 2024,https://madpa2024.calicotab.com/madpa2024/,Australs,Oceania,S-A+,J-C,False,True,2024-06-01,tab,3.0,api,164.0,20.0,True,53.0
 Monash Pre-WUDC 2023,https://mad2024.calicotab.com/madprewudc2023/,BP,Oceania,S-A,J-C,False,True,2023-12-09,tab,5.0,api,625.0,69.0,True,57.0
 Monash Pre-WUDC 2025,https://monashprewudc.calicotab.com/monashprewudc2025/,BP,Oceania,S-AA,J-C,False,True,2025-11-22,tab,5.0,api,451.0,48.0,True,46.0
+Mumbai Pre-WUDC 2025,https://mumbaiprewudc2025.calicotab.com/mumbaiprewudc25/,BP,Asia,S-B,J-C,False,True,2025-12-13,tab,5.0,api,606.0,61.0,True,59.0
+NA Spar Open 2021,https://nasparopen.calicotab.com/nasparopen2021/,BP,North America,S-B,J-C,False,True,2021-03-26,tab,5.0,api,449.0,47.0,True,36.0
+NA Spar Pre-WUDC 2023,https://nasparprewudc2023.calicotab.com/nasparprewudc2023/,BP,North America,S-B,J-C,False,True,2023-12-17,final ballots,5.0,api,349.0,39.0,True,28.0
+NALSAR IV 2021,https://nalsariv2021.calicotab.com/Nalsariv2021/,BP,Asia,S-B,J-C,False,True,2021-09-17,tab,5.0,api,796.0,84.0,True,69.0
 NAUDC 2020,https://docs.google.com/spreadsheets/d/1il0BnpSDKJb6nIQ6BY2MheKyhpczyhdoP87pgLt7hBk/edit?gid=0#gid=0,BP,North America,S-A,,True,False,,,,,,,,
 NAUDC 2025,https://naudc2025.calicotab.com/naudc2025/,BP,North America,S-AA,J-A+,True,True,2025-03-29,tab,7.0,api,1552.0,113.0,True,75.0
 NAUDC 2026,https://naudc2026.calicotab.com/_/,BP,North America,S-AA,J-AA+,True,True,2026-03-06,tab,7.0,api,1051.0,76.0,True,68.0
+NTU (Nanyang) Pro-Ams 2026,https://ntuproams2026.calicotab.com/_/,BP,Asia,S-B,J-C,False,True,2026-07-11,tab,5.0,api,336.0,36.0,True,20.0
+NUS Pre-Worlds 2023,https://nuspreworlds.calicotab.com/_/,BP,Asia,S-B,J-E,False,True,2023-07-01,placeholder,5.0,api,421.0,44.0,True,23.0
 Nanyang TU DC 2024,https://ntudc2024.calicotab.com/_/,AP,Asia,S-A,J-B,False,True,2024-03-09,tab,5.0,api,681.0,46.0,True,40.0
+Nanyang TU DC 2025,https://ntudc2025.calicotab.com/_/,AP,Asia,S-B,J-C,False,True,2025-05-24,tab,5.0,api,629.0,42.0,True,38.0
 Nepal Australs 2021,https://australs2021.calicotab.com/_/,Australs,Asia,S-AAA,J-A+,True,True,2021-12-29,tab,8.0,api,2376.0,104.0,True,114.0
+Norwich IV 2026,https://norwichiv2026.calicotab.com/norwichiv2026/,BP,IONA,S-B,J-C,False,True,2026-03-28,tab,5.0,api,229.0,24.0,True,16.0
+Norwich Online 2025,https://norwichonline25.calicotab.com/norwichonline25/,BP,IONA,S-B,J-E,False,True,2025-06-21,tab,5.0,api,334.0,36.0,True,44.0
+Norwich Pre-WUDC 2026,https://norwichprewudc2026.calicotab.com/norwichprewudc2026/,BP,IONA,S-B,J-B,False,True,2026-10-03,tab,5.0,api,407.0,44.0,True,48.0
 Odesa Open Pre-WUDC 2023,https://ukrainedebates.calicotab.com/odesa2023/,BP,Europe,S-AA,J-B,False,True,2023-05-26,tab,5.0,api,541.0,56.0,True,69.0
 Osaka IV 2024,https://osakaiv2024.calicotab.com/_/,BP,Asia,S-A+,J-E,False,True,2024-09-07,tab,5.0,api,776.0,84.0,True,48.0
+Ottawa IV 2025,https://eds.calicotab.com/ottawaiv2025/,BP,North America,S-B,J-C,False,True,2025-02-01,tab,5.0,api,519.0,52.0,True,46.0
+Ottawa IV 2026,https://eds.calicotab.com/ottawaiv2026/,BP,North America,S-B,J-C,False,True,2026-01-31,tab,5.0,api,427.0,44.0,True,41.0
 Ottawa Open 2025,https://ottawa27wudc.calicotab.com/ottawaopen2025/,BP,North America,S-AA,J-AA,False,True,2025-07-19,tab,5.0,api,698.0,73.0,True,50.0
+Ottawa Round Robin 2024,https://eds.calicotab.com/ottawarr2024/,BP,North America,S-B,J-E,False,True,2024-04-26,tab,10.0,api,320.0,16.0,True,37.0
+Ottawa Round Robin 2025,https://eds.calicotab.com/ottawaroundrobin2025/,BP,North America,S-B,J-E,False,True,2025-04-26,tab,10.0,api,318.0,16.0,True,34.0
+Ottawa Round Robin 2026,https://eds.calicotab.com/ottawaroundrobin2026/,BP,North America,S-B,J-E,False,True,2026-05-02,tab,10.0,api,308.0,16.0,True,41.0
 Ottawa Summer 2026,https://ottawasummer2026.calicotab.com/_/,BP,North America,S-A+,J-B,False,True,2026-06-27,tab,7.0,api,791.0,78.0,True,69.0
 Oxford Charity Open (III) 2026,https://oxfordcharity26.calicotab.com/iii/,BP,IONA,S-A+,J-B,False,True,2026-06-13,tab,5.0,api,793.0,80.0,True,58.0
 Oxford Charity Open 2025,https://oxfordcharity25.calicotab.com/_/,BP,IONA,S-A,J-B,False,True,2025-10-19,tab,4.0,api,401.0,52.0,True,29.0
@@ -193,35 +307,75 @@ Oxford ROSMD (DOTY) 2026,https://docs.google.com/spreadsheets/d/15MTTkiuI-XZgZ0c
 PakDebate Forum Open 2025,https://pakdebateforum.calicotab.com/open2025/,BP,Asia,S-A+,J-B,False,True,2025-07-26,tab,5.0,api,425.0,43.0,True,31.0
 Pakistan Pre-ABP 2024,https://pakdebateforum.calicotab.com/pakistanpreabp/,BP,Asia,S-A+,J-B,False,True,2024-09-28,tab,5.0,api,886.0,92.0,True,60.0
 Panama WUDC 2025,https://wudc2025.calicotab.com/open/,BP,WUDC,S-WUDC,J-WUDC,True,True,2024-12-30,tab,9.0,api,3725.0,210.0,True,179.0
+Peking Pro-Am 2024,https://pkuproam24.calicotab.com/pkuproam24/,BP,Asia,S-B,J-C,False,True,2024-05-19,final ballots,5.0,api,768.0,80.0,True,32.0
+Penn IV 2026,https://penniv26.calicotab.com/penniv26/,BP,North America,S-B,J-A,False,True,2026-10-25,tab,5.0,api,766.0,80.0,True,77.0
 Penn Pre-WUDC 2024,https://pennwsdc2024.calicotab.com/ppw2024/,BP,North America,S-AA,J-B,False,True,2024-11-24,tab,5.0,api,728.0,76.0,True,114.0
 Penn USUDC 2025,https://pennusudc2025.calicotab.com/_/,BP,North America,S-A,J-AA,False,True,2025-11-21,tab,6.0,api,954.0,80.0,True,95.0
+Peter Maguire IV 2026,https://petermaguireiv2026.calicotab.com/petermaguireiv2026/,BP,IONA,S-B,J-E,False,True,2026-10-10,tab,5.0,api,433.0,45.0,True,39.0
+Philippine IDC 2025,https://pidc2025.calicotab.com/pidc2025/,AP,Asia,S-B,J-D,False,True,2025-06-14,tab,7.0,api,966.0,46.0,True,86.0
+Philippine NDC 2022,https://ndcdiliman2022.calicotab.com/NDCDiliman2022/,BP,Asia,S-B,J-C,False,True,2022-02-18,tab,7.0,api,1476.0,107.0,True,111.0
+Philippine NDC 2024,https://ndc2024.calicotab.com/hermosa/,BP,Asia,S-B,J-C,False,True,2024-11-13,tab,7.0,api,809.0,60.0,True,67.0
+Philippines Debate Open 2024,https://philippinedebateopen.calicotab.com/pdo2024/,AP,Asia,S-B,J-D,False,True,2024-04-28,final ballots,4.0,api,767.0,66.0,True,73.0
+Piper's Pre-WUDC 2022,https://pipers.calicotab.com/pipers/,BP,North America,S-B,J-C,False,True,2022-12-02,tab,5.0,api,275.0,29.0,True,40.0
 Pop Posting Worlds 2021,https://tabtastic.calicotab.com/popposting2021/,Australs,IONA,S-A,J-E,False,True,2021-04-23,tab,5.0,api,234.0,16.0,True,27.0
+Prague Open 2026,https://pragueopen26.calicotab.com/_/,BP,Europe,S-B,J-B,False,True,2026-09-19,tab,5.0,api,395.0,40.0,True,31.0
 Pre-EUDC Challenge Inv. 2024,https://preeudcchallenge2024mini.calicotab.com/_/,BP,Europe,S-A,J-E,False,True,2024-07-20,tab,4.0,api,157.0,20.0,True,15.0
 Princeton IV 2021,https://princetoniv2021.calicotab.com/princetoniv2021/,BP,North America,S-AA+,J-AA,False,True,2021-07-01,placeholder,5.0,api,1333.0,137.0,True,115.0
 Princeton IV 2023,https://princetoniv2023.calicotab.com/princeton23/,BP,North America,S-AAA+,J-AAA,False,True,2023-08-04,tab,5.0,api,1508.0,153.0,True,151.0
 Princeton IV 2024,https://princetoniv2024.calicotab.com/princetoniv2024/,BP,North America,S-AA+,J-A+,False,True,2024-09-21,tab,5.0,api,1254.0,129.0,True,148.0
 Princeton IV 2025,https://princetoniv2025.calicotab.com/princetoniv25/,BP,North America,S-AAA,J-AA,False,True,2025-09-20,tab,5.0,api,1216.0,127.0,True,151.0
 Princeton IV 2026,https://princetoniv26.calicotab.com/princetoniv2026/,BP,North America,S-AA,J-A+,False,True,2026-09-19,tab,5.0,api,1232.0,130.0,True,128.0
+Queen's Tower Charity Open 2021,https://qto2021.netlify.app/2021/,BP,IONA,S-B,J-E,False,True,2021-07-01,placeholder,4.0,page,122.0,17.0,False,0.0
+RMLBPD Pre-WUDC 2023,https://rmlbpd23.calicotab.com/rmlbpd2023/,BP,Asia,S-B,J-C,False,True,2023-10-15,final ballots,5.0,api,780.0,81.0,True,125.0
+Rotterdam Pre-EUDC 2025,https://rotterdampreeudc.calicotab.com/rotterdampreeudc/,BP,Europe,S-B,J-A,False,True,2025-06-07,tab,5.0,api,469.0,48.0,True,46.0
 SIDO 2022,https://sido22.calicotab.com/sido22/,BP,Asia,S-AA,J-AAA,False,True,2022-10-23,final ballots,7.0,api,2102.0,150.0,True,57.0
+SIDO 2023,https://sido23.calicotab.com/sido2023/,BP,Asia,S-B,J-A+,False,True,2023-11-03,tab,6.0,api,1061.0,88.0,True,28.0
 SIDO 2024,https://sido2024.calicotab.com/sido/,BP,Asia,S-AA,J-A+,False,True,2024-03-28,tab,7.0,api,1644.0,116.0,True,33.0
+SIDO 2025,https://sido2025.calicotab.com/sido2025/,BP,Asia,S-B,J-AA,False,True,2025-04-18,tab,6.0,api,1813.0,153.0,True,45.0
 SIDO 2026,https://sido2026.calicotab.com/sido2026/,BP,Asia,S-AA,J-AA+,False,True,2026-03-20,tab,6.0,api,2286.0,192.0,True,53.0
+SSDC Pro-Am 2026,https://proam2026.calicotab.com/proam2026/,BP,Europe,S-B,J-E,False,True,2026-01-31,tab,4.0,api,280.0,37.0,True,32.0
 Scotland Pre-EUDC 2026,https://scotlandpreeudc2026.calicotab.com/scotlandpreeudc2026/,BP,IONA,S-AA,J-B,False,True,2026-07-04,tab,5.0,api,833.0,88.0,True,76.0
+Scottish Mace 2024,https://mace2024.calicotab.com/mace24/,BP,IONA,S-B,J-C,False,True,2024-02-02,tab,5.0,api,232.0,24.0,True,21.0
+Scottish Mace 2025,https://mace2025.calicotab.com/mace2025/,BP,IONA,S-B,J-C,False,True,2025-03-01,tab,5.0,api,212.0,24.0,True,23.0
+Shanghai International DC 2024,https://sidc2024.calicotab.com/SIDC2024/,BP,Asia,S-B,J-C,False,True,2024-11-29,tab,5.0,api,877.0,88.0,True,35.0
+Shri Ram Pre-ABP 2025,https://srbp25.calicotab.com/srbp25/,BP,Asia,S-B,J-C,False,True,2025-08-16,tab,5.0,api,793.0,82.0,True,107.0
 Shumen Online Open 2026,https://shumenonlineopen2026.calicotab.com/_/,BP,Europe,S-A,J-B,False,True,2026-05-23,tab,5.0,api,274.0,28.0,True,28.0
+Singapore DO 2024,https://sdo2024.calicotab.com/sdo2024/,BP,Asia,S-B,J-E,False,True,2024-12-07,tab,5.0,api,437.0,44.0,True,21.0
+Singapore DO 2025,https://sdo2025.calicotab.com/_/,BP,Asia,S-B,J-C,False,True,2025-12-13,tab,5.0,api,550.0,56.0,True,32.0
+Singapore MU Hammers 2025,https://smuhammers2025.calicotab.com/smuhammers2025/,AP,Asia,S-B,J-C,False,True,2025-05-09,tab,4.0,api,456.0,38.0,True,39.0
 Sofia Online Open (Part 2) 2024,https://sofiaonlinept2.calicotab.com/soopt2/,BP,Europe,S-AA,J-AA,False,True,2024-05-24,tab,5.0,api,1221.0,129.0,True,59.0
 Sofia Online Open 2023,https://sofiaonline2023.calicotab.com/_/,BP,Europe,S-AA,J-AA,False,True,2023-05-19,tab,5.0,api,616.0,65.0,True,48.0
 Sofia Online Open 2024,https://sofiaonline24.calicotab.com/_/,BP,Europe,S-AA,J-AA,False,True,2024-03-08,tab,5.0,api,886.0,91.0,True,56.0
+Sofia Open 2022,https://sofiaopen2022.calicotab.com/sofia2022/,BP,Europe,S-B,J-B,False,True,2022-10-23,final ballots,5.0,api,400.0,40.0,True,20.0
+Sofia Open 2024,https://sofiaopen2024.calicotab.com/_/,BP,Europe,S-B,J-B,False,True,2024-10-12,tab,5.0,api,271.0,28.0,True,16.0
 Sofia Pre-EUDC 2023,https://sofiapreeudc.calicotab.com/_/,BP,Europe,S-AA,J-AA+,False,True,2023-08-17,tab,5.0,api,597.0,60.0,True,49.0
 Sofia WUDC 2026,https://wudc2026.calicotab.com/open/,BP,WUDC,S-WUDC,J-WUDC,True,True,2025-12-29,tab,9.0,api,5708.0,323.0,True,291.0
 South China Australs 2025,https://edudrift.calicotab.com/australs2025/,Australs,Asia,S-AAA,J-AA,True,True,2025-07-07,tab,8.0,api,1183.0,50.0,True,58.0
+South East Asia DC 2026,https://seadc2026.calicotab.com/seadc2026/,BP,Asia,S-B,J-C,False,True,2026-02-21,tab,5.0,api,945.0,100.0,True,65.0
+Southampton Open 2023,https://southamptonopen2023.calicotab.com/_/,BP,IONA,S-B,J-A,False,True,2023-03-03,tab,4.0,api,287.0,37.0,True,24.0
+Split Open 2023,https://open-communication.calicotab.com/split2023/,BP,Europe,S-B,J-C,False,True,2023-08-14,final ballots,5.0,api,239.0,24.0,True,18.0
+Split Open 2024,https://splitopen2024.calicotab.com/splitopen2024/,BP,Europe,S-B,J-C,False,True,2024-07-06,tab,5.0,api,320.0,32.0,True,17.0
+Split Open 2025,https://splitopen2025.calicotab.com/split2025/,BP,Europe,S-B,J-C,False,True,2025-07-19,tab,5.0,page,276.0,28.0,True,0.0
+Split Open 2026,https://splitopen2026.calicotab.com/SplitOpen2026/,BP,Europe,S-B,J-E,False,True,2026-07-18,tab,5.0,api,320.0,32.0,True,22.0
+Spring Challenge Open 2025,https://challengeopen.calicotab.com/springchallenge2025/,BP,Europe,S-B,J-A,False,True,2025-03-29,tab,5.0,api,306.0,33.0,True,32.0
+St Andrews Open 2024,https://staopen2024.calicotab.com/staopen24/,BP,IONA,S-B,J-E,False,True,2024-03-08,tab,5.0,api,199.0,20.0,True,16.0
+St Andrews Open 2025,https://standrewsopen2025.calicotab.com/standrewsopen2025/,BP,IONA,S-B,J-C,False,True,2025-02-15,tab,5.0,api,228.0,24.0,True,19.0
+St Andrews Pre-EUDC (Part 1) 2026,https://standrewspreeudcpart1.calicotab.com/standrewspreeudcpart1/,BP,IONA,S-B,J-C,False,True,2026-04-25,tab,5.0,api,413.0,45.0,True,45.0
 St Andrews Pre-EUDC (Part 2) 2026,https://standrewspart2.calicotab.com/_/,BP,IONA,S-A+,J-B,False,True,2026-06-27,tab,5.0,api,691.0,71.0,True,54.0
 St Andrews Pre-EUDC 2024,https://staspreeudc.calicotab.com/_/,BP,IONA,S-AA+,J-A+,False,True,2024-07-06,tab,5.0,api,758.0,79.0,True,70.0
 St Andrews Pre-EUDC 2025,https://standrewspreeudc2025.calicotab.com/_/,BP,IONA,S-AA,J-A,False,True,2025-07-05,tab,5.0,api,825.0,86.0,True,77.0
+Stockholm Pre-EUDC 2025,https://stockholm2025.calicotab.com/stockholmpe25/,BP,Europe,S-B,J-E,False,True,2025-08-01,tab,6.0,api,229.0,21.0,True,12.0
 Structural Reasons Pre-WUDC 2022,https://structuralreasons.calicotab.com/structural/,BP,Europe,S-AAA,J-AA,False,True,2022-12-09,tab,5.0,api,738.0,76.0,True,39.0
 Structural Reasons Volume 2 2023,https://structuralreasons2.calicotab.com/_/,BP,Europe,S-AAA,J-AA+,False,True,2023-04-21,tab,5.0,api,892.0,91.0,True,61.0
+Sudan Fundraiser 2024,https://mace.calicotab.com/fundraiser2024/,BP,Africa,S-B,J-E,False,True,2024-08-17,tab,3.0,api,110.0,20.0,True,49.0
+Sunway AP 2025,https://sunwaydebate.calicotab.com/sap2025/,AP,Asia,S-B,J-C,False,True,2025-04-05,tab,4.0,api,404.0,34.0,True,27.0
 Sunway Debate Open 2022,https://sunwaydebate.calicotab.com/sundo2022/,BP,Asia,S-A,J-B,False,True,2022-12-02,tab,5.0,api,703.0,71.0,True,45.0
 Sunway Debate Open 2023,https://sunwaydebate.calicotab.com/sundo2023/,BP,Asia,S-AA,J-C,False,True,2023-08-25,tab,5.0,api,860.0,89.0,True,79.0
+Sunway Debate Open 2024,https://sunwaydebate.calicotab.com/sundo2024/,BP,Asia,S-B,J-C,False,True,2024-08-24,tab,4.0,api,256.0,32.0,True,18.0
 Sunway Debate Open 2025,https://sunwaydebate.calicotab.com/sundo2025/,BP,Asia,S-A,J-C,False,True,2025-08-09,tab,5.0,api,711.0,75.0,True,35.0
 Sunway Debate Open 2026,https://sunwaydebate.calicotab.com/sundo2026/,BP,Asia,S-A,J-E,False,True,2026-08-15,tab,5.0,api,810.0,83.0,True,40.0
+Sunway Pre-Nationals 2023,https://sunwaydebate.calicotab.com/spren2023/,BP,Asia,S-B,J-C,False,True,2023-10-20,tab,5.0,api,577.0,59.0,True,48.0
+Sydney Easters 2026,https://easters2026.calicotab.com/easters2026/,Australs,Oceania,S-B,J-A+,False,True,2026-04-07,tab,6.0,api,1254.0,72.0,True,78.0
 Sydney Mini 2022,https://sydmini2022.calicotab.com/sydmini2022/,BP,Oceania,S-A,J-C,False,True,2022-06-25,tab,5.0,api,315.0,32.0,True,27.0
 Sydney Mini 2023,https://sydneymini2023.calicotab.com/sydneymini2023/,BP,Oceania,S-AA,J-A,False,True,2023-12-15,tab,6.0,api,334.0,36.0,True,28.0
 Sydney Mini 2024,https://sydmini2024.calicotab.com/sydmini24/,BP,Oceania,S-AA,J-A,False,True,2024-12-13,tab,6.0,api,368.0,40.0,True,25.0
@@ -230,9 +384,21 @@ Tabtastic Autumn Open 2023,https://autumnopen2023.calicotab.com/_/,BP,IONA,S-A+,
 Tabtastic Spring Open 2023,https://springopen2023.calicotab.com/_/,BP,IONA,S-AA,J-AA,False,True,2023-03-17,tab,5.0,page,550.0,57.0,True,0.0
 Tabtastic Summer Open 2023,https://summeropen2023.calicotab.com/_/,BP,Europe,S-AA,J-A+,False,True,2023-06-30,tab,5.0,api,711.0,72.0,True,56.0
 Taylor's AP 2024,https://taydo2022.calicotab.com/tap2024/,AP,Asia,S-A,J-B,False,True,2024-04-20,tab,4.0,api,493.0,44.0,True,43.0
+Taylor's AP 2025,https://taydo2022.calicotab.com/tap2025/,AP,Asia,S-B,J-B,False,True,2025-05-17,tab,5.0,api,607.0,42.0,True,43.0
+Taylor's Debate Open 2022,https://taydo2022.calicotab.com/taydo2022/,BP,Asia,S-B,J-B,False,True,2022-09-23,tab,4.0,api,315.0,42.0,True,40.0
+Taylor's Debate Open 2023,https://taylorsdebate.calicotab.com/taydo2023/,BP,Asia,S-B,J-C,False,True,2023-09-08,tab,4.0,api,367.0,52.0,True,24.0
+Taylor's Debate Open 2025,https://taydo2022.calicotab.com/taydo2025/,BP,Asia,S-B,J-E,False,True,2025-08-16,tab,5.0,api,398.0,40.0,True,17.0
+Taylor’s Debate Open 2026,https://taydo2022.calicotab.com/taydo2026/,BP,Asia,S-B,J-C,False,True,2026-10-03,tab,5.0,api,519.0,52.0,True,23.0
+Technion Open 2023,https://technion2023.calicotab.com/_/,BP,Europe,S-B,J-A,False,True,2023-11-24,tab,5.0,api,540.0,56.0,True,36.0
+Technion Open 2026,https://technionopen26.calicotab.com/Technion26/,BP,Europe,S-B,J-C,False,True,2026-05-16,tab,5.0,api,313.0,32.0,True,35.0
 Thailand WUDC 2020,https://wudc2020.calicotab.com/wudc2020/,BP,WUDC,S-WUDC,J-WUDC,True,True,2019-12-28,tab,9.0,api,6271.0,348.0,True,289.0
+Thane Pre-ABP 2026,https://thanepreabp.calicotab.com/thanepreabp2026/,BP,Asia,S-B,J-C,False,True,2026-08-08,tab,5.0,api,724.0,76.0,True,61.0
+The Call Out 2022,https://thecallout2022.calicotab.com/_/,BP,Africa,S-B,J-C,False,True,2022-11-26,tab,4.0,api,213.0,30.0,True,25.0
+Theology Open 2021,https://tabtastic.calicotab.com/theologyopen2021/,BP,IONA,S-B,J-E,False,True,2021-05-08,tab,4.0,page,243.0,32.0,True,0.0
 Tokyo IV 2023,https://tokyoiv2023.calicotab.com/tokyoiv2023/,BP,Asia,S-AA,J-A,False,True,2023-06-03,tab,5.0,api,864.0,90.0,True,57.0
 Tokyo IV 2025,https://tokyoiv2025.calicotab.com/tokyoiv2025/,BP,Asia,S-A+,J-A+,False,True,2025-09-06,tab,5.0,api,1062.0,112.0,True,75.0
+Tokyo NEADC 2021,https://neadc.calicotab.com/neadc/,BP,Asia,S-B,J-AA,False,True,2021-11-20,tab,6.0,api,1267.0,109.0,True,93.0
+Trinity IV 2021,https://tabtastic.calicotab.com/trinityiv2021/,BP,IONA,S-B,J-B,False,True,2021-01-29,tab,5.0,api,688.0,70.0,True,60.0
 Trinity IV 2022,https://trinity2022.calicotab.com/iv/,BP,IONA,S-AA,J-AA,False,True,2022-02-18,tab,5.0,api,810.0,83.0,True,79.0
 Trinity IV 2023,https://trinity2023.calicotab.com/iv/,BP,IONA,S-A+,J-AA,False,True,2023-02-03,tab,5.0,api,547.0,56.0,True,39.0
 Trinity IV 2024,https://trinity2024.calicotab.com/iv/,BP,IONA,S-A,J-B,False,True,2024-02-09,tab,5.0,api,429.0,44.0,True,34.0
@@ -240,20 +406,34 @@ Trinity IV 2025,https://trinityiv2025.calicotab.com/trinityiv2025/,BP,IONA,S-A+,
 Trinity IV 2026,https://trinityiv2026.calicotab.com/trinityiv2026/,BP,IONA,S-A+,J-A,False,True,2026-02-07,tab,5.0,api,712.0,72.0,True,72.0
 Trinity Open 2023,https://trinityopen2023.calicotab.com/trinityopen2023/,BP,IONA,S-A+,J-B,False,True,2023-06-02,tab,5.0,api,414.0,44.0,True,30.0
 Trinity Open 2024,https://trinityopen2024.calicotab.com/trinityopen2024/,BP,IONA,S-A,J-C,False,True,2024-06-14,tab,5.0,api,278.0,28.0,True,28.0
+Trinity Open 2025,https://trinityopen2025.calicotab.com/trinityopen2025/,BP,IONA,S-B,J-B,False,True,2025-05-31,tab,5.0,api,396.0,40.0,True,31.0
 Trinity Open 2026,https://trinityopen2026.calicotab.com/trinityopen2026/,BP,IONA,S-A,J-C,False,True,2026-06-06,tab,5.0,api,383.0,40.0,True,33.0
+U Queensland Online Open 2025,https://uqonlineopen2025.calicotab.com/uqonlineopen2025/,BP,Oceania,S-B,J-C,False,True,2025-08-23,tab,5.0,api,272.0,32.0,True,53.0
 U Queensland Pre-Australs 2025,https://uqpreaustrals2025.calicotab.com/uqpa2025/,Australs,Oceania,S-AA,J-E,False,True,2025-06-28,tab,5.0,api,558.0,40.0,True,60.0
 UADC 2020,https://bduadc2020.calicotab.com/uadc2020/,AP,Asia,S-A+,J-A,True,True,2020-12-16,final ballots,8.0,api,2457.0,105.0,True,82.0
 UADC 2021,https://edudriftbackup.calicotab.com/uadc2021/,AP,Asia,S-AA,J-AA,True,True,2021-10-01,tab,8.0,api,2365.0,100.0,True,163.0
 UADC 2024,https://uadc2024.au-tab.app/uadc2024/,AP,Asia,S-A+,J-AA,True,True,2024-06-02,tab,8.0,api,1343.0,56.0,True,58.0
+UCD Peter Maguire IV 2022,https://petermaguireiv.calicotab.com/petermaguireiv2022/,BP,IONA,S-B,J-C,False,True,2022-10-14,tab,5.0,api,304.0,32.0,True,33.0
+UCD Peter Maguire IV 2023,https://pmiv23.calicotab.com/_/,BP,IONA,S-B,J-C,False,True,2023-10-14,tab,5.0,page,275.0,28.0,True,0.0
+UCD Peter Maguire IV 2025,https://petermaguire2025.calicotab.com/petermaguire2025/,BP,IONA,S-B,J-C,False,True,2025-01-25,tab,5.0,,0.0,28.0,True,21.0
 UCL IV 2023,https://ucliv2023.calicotab.com/_/,BP,IONA,S-A,J-C,False,True,2023-03-24,tab,5.0,api,397.0,40.0,True,31.0
+UCL IV 2024,https://ucliv24.calicotab.com/ucliv2024/,BP,IONA,S-B,J-C,False,True,2024-03-23,sheet,5.0,api,276.0,28.0,True,29.0
+UCL IV 2026,https://ucl2026.calicotab.com/ucl2026/,BP,IONA,S-B,J-C,False,True,2026-03-14,tab,5.0,api,302.0,32.0,True,30.0
+UCL Pro-Am 2025,https://uclproam2025.calicotab.com/uclproam2025/,BP,IONA,S-B,J-C,False,True,2025-02-02,tab,4.0,api,341.0,44.0,True,47.0
 UCLA IV 2023,https://ucladebateunion.calicotab.com/uclaiv2023/,BP,North America,S-A+,J-A,False,True,2023-09-15,tab,5.0,api,542.0,57.0,True,68.0
+UCLA IV 2024,https://uclaiv2024.calicotab.com/uclaiv2024/,BP,North America,S-B,J-A+,False,True,2024-09-29,tab,5.0,api,459.0,48.0,True,51.0
 UCLA IV 2025,https://uclaiv2025.calicotab.com/uclaiv2025/,BP,North America,S-AA,J-A,False,True,2025-09-28,tab,5.0,api,790.0,79.0,True,66.0
 UCLA USUDC 2026,https://usudc2026.calicotab.com/usudc2026/,BP,North America,S-A+,J-A+,False,True,2026-11-15,tab,5.0,api,926.0,92.0,True,73.0
+UNSW IV 2025,https://unswtabs2025.calicotab.com/unswiv/,BP,Oceania,S-B,J-E,False,True,2025-09-06,tab,7.0,api,260.0,25.0,True,24.0
+UNSW November Knockout 2026,https://unswtabs2026.calicotab.com/unswnovemberknockout2026/,BP,Oceania,S-B,J-E,False,True,2026-11-07,tab,6.0,api,141.0,12.0,True,42.0
 UNSW Pre-Australs 2025,https://unswtabs2025.calicotab.com/preaustrals2025/,Australs,Oceania,S-AA,J-E,False,True,2025-06-21,tab,5.0,api,391.0,28.0,True,34.0
+UNSW Pre-Easters 2026,https://unswtabs2026.calicotab.com/preeasters2026/,Australs,Oceania,S-B,J-C,False,True,2026-03-28,tab,5.0,api,383.0,28.0,True,26.0
 UNSW Pro-Am 2022,https://unsw22.calicotab.com/pro-am2022/,BP,Oceania,S-A+,J-C,False,True,2022-08-20,sheet,5.0,api,244.0,28.0,True,13.0
+UNSW Pro-Am 2023,https://unsw2023.calicotab.com/unswproam/,BP,Oceania,S-B,J-E,False,True,2023-09-23,tab,5.0,api,186.0,20.0,True,18.0
 UNSW Sports IV 2025,https://unswtabs2025.calicotab.com/sportsiv/,BP,Oceania,S-A,J-E,False,True,2025-11-08,tab,5.0,api,216.0,24.0,True,18.0
 UQ Easters 2024,https://easters2024.calicotab.com/easters2024/,Australs,Oceania,S-A,J-A,False,True,2024-04-02,tab,6.0,api,1079.0,62.0,True,66.0
 USC IV 2025,https://usciv2025.calicotab.com/_/,BP,North America,S-A+,J-B,False,True,2025-02-15,tab,5.0,api,494.0,51.0,True,35.0
+USC IV 2026,https://usciv2026.calicotab.com/_/,BP,North America,S-B,J-B,False,True,2026-04-25,tab,5.0,api,343.0,36.0,True,27.0
 USU IV 2026,https://usutabs2025.calicotab.com/usuiv2025/,BP,Oceania,S-A,J-C,False,True,2025-08-30,tab,5.0,api,141.0,16.0,True,7.0
 USU Open 2024,https://usutabs2024.calicotab.com/usuopen2024/,Australs,Oceania,S-AA,J-E,False,True,2024-05-11,tab,5.0,api,326.0,24.0,True,109.0
 USU Open 2025,https://usutabs2025.calicotab.com/usuopen2025/,Australs,Oceania,S-A+,J-E,False,True,2025-05-10,tab,5.0,api,304.0,22.0,True,101.0
@@ -262,37 +442,45 @@ USU POC Pro-Am 2026,https://usutabs2026.calicotab.com/usupocproam/,BP,Oceania,S-
 USU Pre-Australs 2024,https://usutabs2024.calicotab.com/pa2024/,Australs,Oceania,S-AA,J-C,False,True,2024-06-23,final ballots,5.0,api,194.0,14.0,True,15.0
 USU Pre-Australs 2025,https://usutabs2025.calicotab.com/pa2025/,Australs,Oceania,S-AA,J-E,False,True,2025-05-31,tab,5.0,,0.0,16.0,True,0.0
 USU Pre-Australs 2026,https://usutabs2026.calicotab.com/usupreaustrals2026/,Australs,Oceania,S-A,J-B,False,True,2026-06-27,tab,5.0,api,308.0,22.0,True,29.0
+UT Sydney IV 2021,https://utsiv2021.calicotab.com/uts-iv-2021/,BP,Oceania,S-B,J-E,False,True,2021-05-29,tab,3.0,api,118.0,20.0,True,10.0
 UTS IV 2023,http://www.utstabs2023.calicotab.com/utsiv2023/,BP,Oceania,S-A,J-C,False,True,2023-10-29,final ballots,5.0,api,151.0,16.0,True,15.0
 UTS Open 2022,https://utsopen2022.calicotab.com/utsopen2022/,BP,Oceania,S-A,J-C,False,True,2022-09-10,tab,5.0,api,156.0,20.0,True,18.0
 UTS Open 2023,http://www.utstabs2023.calicotab.com/utsopen2023/,Australs,Oceania,S-AA,J-E,False,True,2023-05-06,tab,5.0,api,249.0,18.0,True,83.0
 UTS Pre-Australs 2023,http://www.utstabs2023.calicotab.com/preaustrals2023/,Australs,Oceania,S-AA,J-E,False,True,2023-06-03,tab,5.0,api,187.0,14.0,True,17.0
+UTS Pre-Australs 2026,https://utsdebsoc.calicotab.com/utspreaustrals26/,Australs,Oceania,S-B,J-E,False,True,2026-06-13,tab,5.0,api,315.0,24.0,True,30.0
 UTS Pro-Am 2021,https://utsproam.calicotab.com/utsproam2021/,Australs,Oceania,S-A+,J-C,False,True,2021-09-18,tab,4.0,api,212.0,20.0,True,33.0
 Uhuru Worlds 2023,https://uhuruworlds2023.calicotab.com/uhuru2023/,BP,Africa,S-A,J-C,False,True,2023-06-23,tab,5.0,api,2156.0,228.0,True,128.0
 Uhuru Worlds 2024,https://uhuruworlds2024.calicotab.com/uhuruworlds2024/,BP,Africa,S-A+,J-B,False,True,2024-06-20,tab,5.0,api,3265.0,348.0,True,346.0
 Uhuru Worlds 2025,https://uhuru2025.calicotab.com/_/,BP,Africa,S-AA,J-B,False,True,2025-06-28,tab,5.0,api,3543.0,375.0,True,273.0
+Uhuru Worlds 2026,https://uhuruworlds2026.calicotab.com/_/,BP,Africa,S-B,J-B,False,True,2026-10-16,tab,5.0,api,2652.0,286.0,True,294.0
 Untitled Pre-EUDC 2023,https://untitledpreeudc.calicotab.com/2023/,BP,IONA,S-AA,J-A,False,True,2023-06-16,tab,4.0,api,465.0,60.0,True,50.0
 Untitled Pre-Glasgow 2024,https://untitledpreglasgow.calicotab.com/2024/,BP,IONA,S-AA,J-A,False,True,2024-06-07,tab,5.0,api,591.0,63.0,True,59.0
 Untitled Spring Open 2025,https://untitledspringopen.calicotab.com/untitledspringopen/,BP,IONA,S-A,J-B,False,True,2025-03-01,tab,5.0,api,309.0,32.0,True,26.0
+VIT Vivaatam Pre-ABP 2025,https://vivaatam.calicotab.com/vivaatam25/,BP,Asia,S-B,J-C,False,True,2025-07-26,tab,5.0,api,1089.0,114.0,True,90.0
 Vienna IV 2022,https://viv22.calicotab.com/viv2022/,BP,Europe,S-AA,J-A,False,True,2022-05-15,final ballots,5.0,api,858.0,88.0,True,65.0
 Vienna IV 2023,https://viv2023.calicotab.com/_/,BP,Europe,S-AA,J-AA,False,True,2023-05-12,tab,5.0,api,864.0,88.0,True,70.0
 Vienna IV 2024,https://viennaiv24.calicotab.com/viv24/,BP,Europe,S-AA,J-A,False,True,2024-05-10,tab,5.0,api,876.0,88.0,True,62.0
 Vienna IV 2025,https://viennaiv2025.calicotab.com/ViennaIV2025/,BP,Europe,S-AA,J-AA,False,True,2025-05-17,tab,5.0,api,853.0,88.0,True,85.0
 Vienna IV 2026,https://viennaiv2026.calicotab.com/_/,BP,Europe,S-AA+,J-A,False,True,2026-04-18,tab,5.0,api,869.0,88.0,True,70.0
 Vienna Pre-EUDC 2024,https://viennapreeudc2024.calicotab.com/_/,BP,Europe,S-AAA,J-AA,False,True,2024-06-29,tab,5.0,api,1022.0,105.0,True,93.0
+Vienna Pre-EUDC 2026,https://viennapreeudc2026.calicotab.com/_/,BP,Europe,S-B,J-C,False,True,2026-07-11,tab,5.0,api,434.0,48.0,True,45.0
 Vienna Pre-WUDC 2022,https://viennaprewudc.calicotab.com/_/,BP,Europe,S-AAA,J-AA,False,True,2022-12-16,tab,5.0,api,1100.0,115.0,True,59.0
 Vienna Pre-WUDC 2024,https://viennaprewudc2024.calicotab.com/prewudcvoo2024/,BP,Europe,S-AA+,J-AA,False,True,2024-12-21,tab,5.0,api,1196.0,127.0,True,82.0
 Vienna Pre-WUDC 2025,https://viennaonline2025.calicotab.com/viennaonline025/,BP,Europe,S-AAA,J-AA+,False,True,2025-12-20,tab,5.0,api,1420.0,150.0,True,104.0
 Vietnam WUDC 2024,https://wudc2024.calicotab.com/wudc/,BP,WUDC,S-WUDC,J-WUDC,True,True,2023-12-28,tab,9.0,api,5159.0,296.0,True,227.0
 Warwick IV 2022,https://warwickiv2022.calicotab.com/warwickiv2022/,BP,IONA,S-A,J-A,False,True,2022-01-29,tab,4.0,api,376.0,49.0,True,38.0
+Warwick Open 2024,https://warwickopen2024.calicotab.com/warwickopen2024/,BP,IONA,S-B,J-B,False,True,2024-03-15,tab,5.0,api,374.0,41.0,True,39.0
 Warwick Open 2025,https://warwickopen.calicotab.com/warwickopen/,BP,IONA,S-A+,J-A+,False,True,2025-02-15,tab,5.0,api,733.0,75.0,True,51.0
 Warwick Pre-EUDC 2025,https://warwick2025.calicotab.com/_/,BP,IONA,S-AA,J-A,False,True,2025-07-12,tab,5.0,api,1107.0,116.0,True,83.0
 Warwick Pre-EUDC 2026,https://warwick2026.calicotab.com/_/,BP,IONA,S-A+,J-C,False,True,2026-07-11,tab,5.0,api,865.0,93.0,True,69.0
+Waterloo IV 2026,https://waterlooiv.calicotab.com/waterlooiv2026/,BP,North America,S-B,J-B,False,True,2026-05-24,tab,5.0,api,341.0,36.0,True,36.0
 Western IV 2022,https://westerniv.calicotab.com/westerniv2022/,BP,North America,S-AA,J-A+,False,True,2022-10-09,final ballots,5.0,api,827.0,88.0,True,83.0
 Western IV 2023,https://western2023.calicotab.com/western2023/,BP,North America,S-A+,J-A,False,True,2023-10-06,tab,5.0,api,946.0,98.0,True,87.0
 Western IV 2024,https://westerniv2024.calicotab.com/western2024/,BP,North America,S-A,J-A,False,True,2024-10-06,tab,5.0,api,502.0,56.0,True,65.0
 Western IV 2025,https://westerniv2025.calicotab.com/_/,BP,North America,S-A+,J-A+,False,True,2025-10-11,tab,5.0,api,724.0,74.0,True,73.0
 Western IV 2026,https://westerniv26.calicotab.com/westerniv26/,BP,North America,S-A,J-B,False,True,2026-10-11,tab,5.0,api,482.0,55.0,True,48.0
 Wollongong Australs 2026,https://australs2026.calicotab.com/australs2026/,Australs,Oceania,S-AA,J-A+,True,True,2026-07-02,tab,8.0,api,1251.0,54.0,True,64.0
+Wollongong Minigong 2024,https://minigong2024.calicotab.com/minigong2024/,BP,Oceania,S-B,J-E,False,True,2024-10-19,tab,5.0,api,150.0,16.0,True,14.0
 Wollongong Minigong 2025,https://minigong2025.calicotab.com/minigong2025/,BP,Oceania,S-A,J-E,False,True,2025-09-27,tab,5.0,api,238.0,28.0,True,16.0
 Yale IV 2021,https://yaleiv2021.netlify.app/2021/,BP,North America,S-AA+,J-AA+,False,True,2021-07-01,placeholder,5.0,page,1644.0,174.0,False,0.0
 Yale IV 2022,https://yaleiv2022.calicotab.com/_/,BP,North America,S-AA,J-A+,False,True,2022-10-28,tab,5.0,api,1168.0,120.0,True,84.0
@@ -303,6 +491,8 @@ Yale IV 2026,https://yaleiv2026.calicotab.com/_/,BP,North America,S-A,J-A,False,
 Yale IV Fall 2021,https://yaleivfall21.calicotab.com/_/,BP,North America,S-AA,J-AAA,False,True,2021-12-03,tab,5.0,api,1240.0,128.0,True,152.0
 Zagreb EUDC 2022,https://eudc2022.calicotab.com/eudc2022/,BP,Europe,S-AAA,J-AAA,True,True,2022-08-06,final ballots,9.0,api,2689.0,151.0,True,149.0
 Zagreb Open 2024,https://tab.debate.si/zagreb-open-24/,BP,Europe,S-A+,J-A,False,True,2024-03-02,sheet,5.0,api,480.0,48.0,True,24.0
+Zagreb Open 2025,https://zgopen2025.calicotab.com/zgopen2025/,BP,Europe,S-B,J-B,False,True,2025-03-15,tab,5.0,api,558.0,56.0,True,31.0
+Zagreb Open 2026,https://brinatabby.calicotab.com/zagreb2026/,BP,Europe,S-B,J-B,False,True,2026-03-28,tab,5.0,api,432.0,44.0,True,21.0
 Zagreb Pre-EUDC 2024,https://zagrebpreeudc2024.calicotab.com/zagrebpreeudc24/,BP,Europe,S-AA,J-B,False,True,2024-06-14,tab,5.0,api,681.0,70.0,True,48.0
 Zagreb Pre-EUDC 2025,https://zagrebpreeudc2025.calicotab.com/_/,BP,Europe,S-AA,J-A,False,True,2025-06-14,tab,5.0,api,912.0,93.0,True,101.0
 Zagreb Pre-EUDC 2026,https://zgpreeudc26.calicotab.com/zagrebpreeudc26/,BP,Europe,S-A+,J-A,False,True,2026-06-20,tab,5.0,api,925.0,96.0,True,65.0
