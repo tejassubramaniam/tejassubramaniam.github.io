@@ -1,7 +1,7 @@
-"""Filter the Auto-CV tournament list: 2020+, class S-A or above, university level, all regions;
+"""Filter the Auto-CV tournament list: 2020+, class S-B or above, university level, all regions;
 no NorthAms (2v2 format). Writes data/tabs.csv."""
 import re, pandas as pd
-OK = ["S-WUDC", "S-AAA+", "S-AAA", "S-AA+", "S-AA", "S-A+", "S-A"]
+OK = ["S-WUDC", "S-AAA+", "S-AAA", "S-AA+", "S-AA", "S-A+", "S-A", "S-B"]
 df = pd.read_csv("raw/sheet_list.csv")
 sel = df[(df.year >= 2020) & df.speaking_class.isin(OK) & (df.level == "University") & (df.format != "NorthAms")]
 cols = ["tournament", "home_url", "year", "date", "format", "region", "country", "speaking_class", "judging_class",

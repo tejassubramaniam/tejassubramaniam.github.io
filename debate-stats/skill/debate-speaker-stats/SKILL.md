@@ -1,68 +1,83 @@
 ---
 name: debate-speaker-stats
-description: Look up a debater by name in a bundled dataset of ~300 competitive university debating tabs worldwide (2020 onwards, class S-A or above on the Auto-CV tournament list) and report their speaker average over their last 5 comps, last 10 comps and whole career, plus their Auto-CV speaking, judging and combined scores with the achievements behind them. Use whenever the user gives a debater's name and asks about their speaks, speaker average, CV, Auto CV score, results, breaks or tournament history, or asks to compare debaters.
+description: Debating statistics from a bundled dataset of ~500 university debating tabs worldwide (2020 onwards, class S-B or above on Andrew Chen's Auto-CV tournament list). Look up any debater or judge, or rank everyone, by speaker averages (last 5/10 comps, career, best calendar/academic year, best two years), Auto-CV speaking/judging/combined scores, Elo and Glicko-2 ratings (raw and adjusted to each year's field), a combined CV+Elo score, and judge tendencies (fairy/tank lean, calibration, partner-split habits, how they score strong speakers). Use whenever the user names a debater or judge, or asks about speaks, CVs, rankings, ratings, breaks, tournament history, or judges' scoring.
 ---
 
 # Debate speaker stats
 
-Answers questions about individual debaters from a bundled, pre-scraped dataset. Everything runs
-offline from `data/`; no network access is needed.
+Everything runs offline from `data/`; no network access is needed. Three commands:
 
-## How to use
-
-Run the lookup script with the person's name:
+## 1. Look someone up
 
 ```bash
 python3 scripts/lookup.py "Tejas Subramaniam"
+python3 scripts/lookup.py "Matt Toomey" "Matthew Toomey"   # several spellings of one person
+python3 scripts/lookup.py --search toomey                  # find spellings
 ```
 
-- **Several spellings of one person:** pass them all, e.g. `lookup.py "Matt Toomey" "Matthew Toomey"`.
-  The matcher already ignores case, accents, punctuation, emoji and anything in quotes or brackets
-  (nicknames), and for names of three or more words it also tries first+last and first two words.
-  It does not know that Matt = Matthew.
-- **Not sure of the spelling:** `lookup.py --search toomey` lists matching names and how many tabs each appears on.
-- **Include Australs/AP/World Schools-format speaks in the averages:** add `--all-formats`. By default averages use BP
-  tabs only, because 3v3 speaks sit on different scales (Auto-CV equates 79.11 in BP to 77.17 Australs, 79.28 AP).
-- **Structured output:** add `--json`.
+Shows speaker averages (last 5, last 10, career), Auto-CV with the achievements behind it, the person's value and
+rank on every metric below (speaker and judge), and their tournament list. Add `--all-formats` to include
+Australs/AP/World Schools speaks in the averages, or `--json` for structured output.
 
-Always check the "Matched tab names" line. If it pulls in someone else with a similar name, or misses
-a spelling, rerun with the right list of names. Two different people with the same name cannot be
-separated.
+Always check the "Matched tab names" line: it can pull in a different person with a similar name, and two people
+with exactly the same name cannot be separated.
 
-## What the numbers mean
+## 2. Rank everyone
 
-- **Speaker averages** are per speech over prelim rounds (no ghost/iron or reply speeches),
-  over the person's 5 and 10 most recent comps in the dataset, and over all of them. If they have
-  fewer comps than that, all are used and the count is shown.
-- **Auto-CV scores** follow Andrew Chen's "Auto Debating CVs: How It Works" (v1.8, BP defaults):
-  - Up to 3 speaking achievements per tab (furthest outround, team-tab position, speaker-tab position), each
-    scored from the tab's speaking class. Tab positions count only in the top half, and only for people who
-    spoke at least half the prelims. Pro-am, semi-pro and similar adjustments come from the partner's average,
-    and premier regional majors get +0.4.
-  - Up to 2 judging achievements per tab (furthest outround judged, furthest chaired), scored from the tab's judging
-    class, with the category step-downs for non-open outrounds. Adjcore get a flat Open-GF-minus-0.8 achievement,
-    and non-BP judging gets −0.8.
-  - Ghost copies (−0.8 each) and cross-category ghosts (judging→speaking −2.4, speaking→judging −4.8) are applied.
-    Speaking = mean of the top 10, judging = mean of the top 10 (at most 5 adjcore), and combined = mean of the top 15
-    (at most 10 of each kind).
-  - Tournament classes (speaking, judging and per-category) come from the Auto-CV tournament list, not recomputed.
+```bash
+python3 scripts/leaderboard.py --list                  # all metrics with descriptions
+python3 scripts/leaderboard.py career                  # top 30
+python3 scripts/leaderboard.py elo_adj --top 50
+python3 scripts/leaderboard.py calibrated --min-speaking-cv 9   # judges, only strong speakers as judges
+python3 scripts/leaderboard.py tank --min 40           # change the minimum rooms/comps
+```
 
-## Caveats to tell the user when relevant
+Speaker metrics: `career`, `last10`, `last5`, `calendar_year`, `academic_year` (May–April), `consecutive_pair`,
+`any_pair`, `cv`, `cv_combined`, `cv_all_formats`, `elo`, `elo_peak`, `elo_adj`, `elo_adj_peak`, `elo_adj_blend`,
+`glicko`, `glicko_peak`, `combined`.
+Judge metrics: `fairy`, `tank`, `calibrated`, `uncalibrated`, `uncalibrated_teams`, `partner_gaps`, `gap3`,
+`even_partners`, `strong_fairy`, `strong_tank`, `strong_calibrated`.
 
-- The dataset is a **subset** of the Auto-CV list: university tabs from 2020 onwards of class S-A or higher, all regions,
-  but no WSDC (schools) or NorthAms (2v2). So Auto-CV scores here are usually **at or below** the official app's.
-  They're lower for anyone whose best results are pre-2020, from smaller tournaments (below S-A), or at WSDC.
-- AP, Australs and World Schools format tabs are included for CV scores but left out of speaker averages by default,
-  because their speaks sit on different scales.
-- A few tabs could not be read or hide their scores; `data/tournaments.csv` has a `scraped` flag and `n_speeches` per tab.
-- Concurrent (gold/silver) outrounds and ESL/EFL subtournament rules beyond the category class are simplified.
-- Dates come from each tab's first prelim; tabs with no date use a mid-year placeholder (`date_source` column).
+## 3. Custom questions
 
-## Data files
+For anything else, load the CSVs in `data/` with pandas or `csv`, using the same name matching
+(`words`, `keys`, `matches` in `scripts/lookup.py`; `people.csv` maps every tab name to a person id).
 
-- `data/tournaments.csv`: tab, URL, date, format, speaking/judging class, premier-regional-major flag, coverage counts
-- `data/speeches.csv.gz`: tournament, name, team, round, speaks
-- `data/speaking_achievements.csv.gz` and `data/judging_achievements.csv.gz`: every scored achievement with its base points and adjustments
+## Definitions
 
-For questions the script doesn't answer directly (rankings, comparisons, other averages), load these CSVs
-with pandas or `csv` and compute from them, using the same name matching (`words`, `keys`, `matches` in `scripts/lookup.py`).
+- **Speaker averages** are per speech over prelims (no reply or iron/ghost speeches), BP tabs only by default.
+  Minimums: career and last-10 need 10 comps; single years need 5 comps; two-year pairs need 8.
+  Comps count in the year in their name (Vietnam WUDC 2024 is 2024).
+- **Auto-CV** follows Andrew Chen's "Auto Debating CVs: How It Works" v1.8 (BP defaults). Each tab gives up to
+  3 speaking achievements: outround, team tab and speaker tab. Each also gives up to 2 judging achievements:
+  furthest judged and furthest chaired. These include pro-am, premier-major (+0.4) and category adjustments.
+  Ghost and cross-category ghost copies are added, then the score averages the top 10 (speaking or judging) or the
+  top 15 (combined). Tournament classes come from Chen's list.
+- **Elo / Glicko-2**: every pair of speakers in a prelim room is a game, and the higher speaks wins (equal speaks
+  draw). BP tabs only. Elo uses K = 4 per game, so a result's weight halves every ~3–4 tabs. Glicko-2 uses
+  monthly rating periods. "Peak" Elo ignores the first 15 rounds; peak Glicko needs RD ≤ 50.
+- **Adjusted Elo** (`elo_adj*`) is Elo minus the mean of that calendar year's top-50 active ratings. This removes
+  rating inflation, which grew about 280 points from 2020 to 2026. `elo_adj` (current) is one-sided: it's the
+  higher of the latest value and the median of the last 5 tabs, so hot streaks count and one bad last tab
+  doesn't. `elo_adj_peak` is the best end-of-year value.
+- **combined** is the mean percentile of BP speaking CV and adjusted current Elo, over people with 5+ BP comps.
+- **Judge metrics** cover prelim chairs on BP tabs (consensus ballots), for chairs with 25+ rooms.
+  - `lean`: the average of (speaks given − the speaker's average in their other rounds at that tab). Positive
+    means fairy, negative means tank.
+  - `error`: the typical size of that gap (root-mean-square).
+  - `error_team_level`: the same, but on team averages, so partner splits are removed.
+  - Partner gaps: `partner_gap_excess` is how much wider than expected the chair splits partners;
+    `gap3_share` is the share of 3+ point splits.
+  - `strong_*`: the same measures, but only for speeches by people with BP speaking CV ≥ 8.5 (40+ such speeches).
+
+## Caveats to mention when relevant
+
+- **The dataset is a subset of Chen's list:** 2020+, S-B and above, no WSDC or NorthAms. Auto-CV scores here are
+  usually at or below the official app's, especially for people whose best results are pre-2020 or at smaller
+  tournaments.
+- **Redacted and placeholder names** ("Speaker 1", "Redacted", "Swing") are excluded.
+  `build/name_overrides.csv` in the source repo credits known redacted speakers.
+- **Rating and judge uncertainties are optimistic,** because games and speeches within one room aren't
+  independent. Treat small differences (about 30 Elo, or about 0.1 in judge error) as ties.
+- **Dates come from each tab's rounds.** A few old tabs use approximate or placeholder dates (`date_source` in
+  `tournaments.csv`).

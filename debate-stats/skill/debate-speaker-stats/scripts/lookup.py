@@ -10,6 +10,7 @@
 Standard library only.
 """
 import argparse, csv, gzip, json, re, sys, unicodedata
+import metrics as M
 from collections import defaultdict
 from pathlib import Path
 
@@ -25,7 +26,10 @@ def words(name):
     s = unicodedata.normalize("NFKD", s.translate(SPECIAL))
     s = "".join(c for c in s if not unicodedata.combining(c))
     s = re.sub(r"[^A-Za-z ]", " ", s).lower()
-    return s.split()
+    w = s.split()
+    # drop stray single letters (position markers like "- O", middle initials) when 2+ real words remain
+    full = [x for x in w if len(x) > 1]
+    return full if len(full) >= 2 else w
 
 
 def keys(name):
@@ -136,12 +140,42 @@ def report(names, all_formats=False):
     s, j, c = cv_scores([a["points"] for a in sa if a["points"] > 0],
                         [(a["points"], a["kind"] == "adjcore") for a in ja if a["points"] > 0])
     matched = sorted({nm for nm, ok in hit.items() if ok})
-    return {"query": names, "matched_names": matched, "tournaments": comps, "averages": stats,
+    persons = M.people_for(set(matched))
+    rankings = []
+    for key, (kind, col, _, _, label) in M.ALL.items():
+        if key in ("tank", "uncalibrated", "even_partners", "strong_tank") or not M.person_rows(kind, persons):
+            continue
+        rows = M.ranked(key)
+        for r in rows:
+            if r["person"] in persons:
+                rankings.append({"metric": key, "label": label, "value": r["value"], "rank": r["rank"],
+                                 "of": len(rows), "person": r["name"], "detail": _detail(key, r)})
+    return {"query": names, "matched_names": matched, "tournaments": comps, "averages": stats, "rankings": rankings,
             "auto_cv": {"speaking": s, "judging": j, "combined": c},
             "speaking_achievements": sorted(sa, key=lambda a: -a["points"]),
             "judging_achievements": sorted(ja, key=lambda a: -a["points"]),
             "coverage": {"n_tabs": sum(1 for t in tours.values() if t["scraped"] == "True"),
                          "latest_tab": max(t["date"] for t in tours.values() if t["date"])}}
+
+
+def _clean(v):
+    try:
+        f = float(v)
+        return str(int(f)) if f == int(f) else f"{f:g}"
+    except (TypeError, ValueError):
+        return v
+
+
+def _detail(key, r):
+    """Context for a ranked value (which year, how many comps or rooms)."""
+    extra = {"calendar_year": ("best_cal_year_when", "best_cal_year_comps"), "academic_year": ("best_acad_year_when", "best_acad_year_comps"),
+             "consecutive_pair": ("best_consec_pair_when",), "any_pair": ("best_any_pair_when",),
+             "elo_adj_peak": ("elo_adj_peak_year",), "glicko": ("glicko_rd",)}.get(key)
+    if extra:
+        return " ".join(f"{c.split('_')[-1]}={_clean(r.get(c))}" for c in extra if r.get(c))
+    if key in M.JUDGE:
+        return f"rooms={_clean(r.get('rooms'))}" + (f" strong_speeches={_clean(r.get('strong_speeches'))}" if key.startswith("strong") else "")
+    return f"comps={_clean(r.get('comps_bp'))}" if r.get("comps_bp") else ""
 
 
 def print_report(r):
@@ -166,6 +200,14 @@ def print_report(r):
         print("\nTop judging achievements:")
         for x in r["judging_achievements"][:10]:
             print(f"  {x['points']:5.2f}  {x['tournament']} ({x['date'][:7]}): {x['detail']}")
+    if r["rankings"]:
+        print("\nRatings and rankings (rank among everyone eligible):")
+        for x in r["rankings"]:
+            v = f"{x['value']:+.0f}" if x["metric"].startswith("elo_adj") else f"{x['value']:.3f}" if "share" in x["label"] else f"{x['value']:.2f}"
+            who = f" [{x['person']}]" if len({y['person'] for y in r['rankings']}) > 1 else ""
+            print(f"  {x['metric']:19s} {v:>8s}  rank {x['rank']:>4d} of {x['of']:<5d} {x['detail']}{who}")
+        print("  (judge rows: fairy = lean, rank 1 most generous; calibrated = typical error, rank 1 best;")
+        print("   partner_gaps / gap3 rank 1 = widest splits. See scripts/leaderboard.py --list for all metrics.)")
     print("\nTournaments spoken (date, class, rounds, average):")
     for c in r["tournaments"]:
         fmt = "" if c["format"] == "BP" else f" [{c['format']}]"

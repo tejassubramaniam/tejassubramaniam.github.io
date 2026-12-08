@@ -1,5 +1,5 @@
 """Cache raw Tabbycat API responses for every tab in data/tabs.csv under raw/tabs/<key>/.
-Re-runnable: tabs whose cache has done.json are skipped unless --force."""
+Re-runnable: tabs whose cache has done.json.gz are skipped unless --force."""
 import gzip, json, re, sys, time, urllib.parse
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -44,7 +44,7 @@ def save(d, name, obj):
 
 def scrape(t):
     d = OUT / key(t.tournament)
-    if (d / "done.json").exists() and not FORCE:
+    if (d / "done.json.gz").exists() and not FORCE:
         return t.tournament, "cached"
     d.mkdir(parents=True, exist_ok=True)
     u = urllib.parse.urlparse(t.home_url)
